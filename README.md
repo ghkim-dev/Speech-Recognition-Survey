@@ -20,6 +20,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | DIRHA-English | 영어 | LDC2018S01 약 85시간 | 다실 아파트, 다수 마이크 | 홈 음성 상호작용 | LDC 조건 미확인 | LDC | ASRU 2015 | [상세](datasets/DIRHA-English.md) |
 | AMI | 영어 | 약 100시간 | 회의, 근접+원거리 마이크 | 다화자 회의·diarization | CC BY 4.0 | 공개 | Carletta et al. 2005 | [상세](datasets/AMI.md) |
 | MChRSR | 영어 | 미확인 | PR2 이동 중 다채널 녹음 | 로봇 ego-noise ASR | 미확인 | 미확인 | 2017 | [상세](datasets/MChRSR.md) |
+| CHiME-3/4 | 영어 | 학습 약 18시간(실 3 + 시뮬 15), 검증 2.9, 평가 2.2시간 | 6채널 태블릿, 4개 실외/공공 잡음 환경 | 엣지 디바이스 소형 어레이 잡음 강건 ASR | CHiME3 LDC 계약 / CHiME-4는 WSJ0 라이선스 전제(미확인) | LDC / 신청 | ASRU 2015, CSL 2017 | [상세](datasets/CHiME-3-4.md) |
+| VoiceBank-DEMAND | 영어 | 학습 11,572쌍 / 테스트 824쌍 | 클린 낭독 + DEMAND 잡음 합성 | 엣지 음성 향상 전처리 | CC BY 4.0(2차 자료 기준) | 공개 (DataShare) | SSW9 2016 | [상세](datasets/VoiceBank-DEMAND.md) |
+| OmniAction | 영어(미확인) | 141,162 에피소드 | 로봇 조작 + 음성·이벤트음·배경음 | 맥락 기반 의도 추론 로봇 조작 | 모델 카드 CC BY-NC 4.0, 데이터셋 미확인 | 공개 (HF) | ICLR 2026 | [상세](datasets/OmniAction.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -33,6 +36,12 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | The DIRHA-English corpus | Ravanelli 외 | ASRU 2015 | DIRHA-English | 가정 원거리 인식 | [요약](papers/2015-DIRHA-English.md) |
 | Single-Channel Robot Ego-Speech Filtering | Li, Hindriks, Kunneman | arXiv 2024 | 자체(Pepper) | 로봇 자기 발화 제거 | [요약](papers/2024-Pepper-Ego-Speech-Filtering.md) |
 | MChRSR | 미확인 | 2017 | MChRSR | 로봇 이동 잡음 ASR | [요약](papers/2017-MChRSR.md) |
+| The third 'CHiME' challenge: Dataset, task and baselines | Barker, Marxer, Vincent, Watanabe | ASRU 2015 | CHiME-3 | 실환경 6채널 잡음 ASR 챌린지 | [요약](papers/2015-CHiME-3-Challenge.md) |
+| An analysis of environment, microphone and data simulation mismatches | Vincent, Watanabe 외 | CSL 2017 | CHiME-4 | 시뮬레이션·실환경 불일치 분석 | [요약](papers/2017-CHiME-4-Mismatch-Analysis.md) |
+| Investigating RNN-based SE for noise-robust TTS | Valentini-Botinhao 외 | SSW9 2016 | VoiceBank-DEMAND | SE 벤치마크 DB 구축 | [요약](papers/2016-VoiceBank-DEMAND.md) |
+| RoboOmni | OpenMOSS 팀 | ICLR 2026 | OmniAction | 옴니모달 맥락 의도 추론 조작 | [요약](papers/2025-RoboOmni.md) |
+| End-to-end Listen, Look, Speak and Act (ELLSA) | Wang, Zhang 외 | ICLR 2026 | LIBERO | 전이중 음성·행동 동시 생성 | [요약](papers/2025-ELLSA.md) |
 
 ## Daily 로그
+- [2026-11-29](daily/2026-11-29.md)
 - [2026-10-29](daily/2026-10-29.md)
