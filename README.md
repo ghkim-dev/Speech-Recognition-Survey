@@ -56,6 +56,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | SPCUP19 (IEEE SP Cup 2019) | 영어 음성 + 백색잡음 | 정지 300개(약 2초)·비행 36개(4초), 8ch | DREGON 장비(쿼드로터 정육면체 8ch, 44.1 kHz), 고정 스피커·이동 드론 | 로터 잡음 하 음성 방향 추정 표준 과제 | 학술·교육 무료 추정(미확인) | 공개 (dregon.inria.fr, Kaggle 미러) | IEEE SPM 2019 | [상세](datasets/SPCup19-Drone-SSL.md) |
 | AVQ (Audio-Visual Quadcopter) | 영어 | 시퀀스 12개, 약 50분 (2차 자료) | 실외, 3DR IRIS 쿼드콥터 원형 8ch(44.1 kHz)+카메라, 고정/이동 음원, SNR −15 dB 이하 | 드론 시청각 화자 위치 추정·음성 향상 | 미확인 | QMUL 페이지 공개로 소개(DroneAudioSet 논문은 비공개로 서술, 미확인) | IROS 2019 | [상세](datasets/AVQ.md) |
 | KWDOA | 영어 | Speech Commands 기반, 약 111 GB | PyroomAcoustics 시뮬레이션, 원형 4ch(57 mm), DOA 정답 | 저가 어레이 로봇의 키워드 검출+화자 방향 추정 | CC BY 4.0 | 공개 (LINDAT) | CAINE 2023 | [상세](datasets/KWDOA.md) |
+| Reachy RENS | 음성 없음(모터 잡음) | 미확인 (참여자당 약 60초) | Reachy Mini 대기·동작 모터 잡음, 크라우드소싱 16 kHz | 휴머노이드 ego-noise 증강·억제 학습 | CC BY 4.0 (카드 기준) | 공개 (Hugging Face 개인 계정) | 없음 | [상세](datasets/Reachy-RENS.md) |
+| LIBERO-Audio | 미확인 | 8과제, 시연 960 에피소드 | LIBERO 시뮬레이션+소리 단서 | 소리 기반 조작 VLA 평가 | 미확인 | 미확인 | ListenVLA (arXiv 2026) | [상세](datasets/LIBERO-Audio.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -115,6 +117,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | DroFiT: A Lightweight Band-fused Frequency Attention Toward Real-time UAV Speech Enhancement | Lee, Jeon, Seo, Kang | arXiv 2025 (ICASSP 2026 투고) | VoiceBank-DEMAND + DJI Flip 잡음 | 주파수 Transformer+TCN 경량 단일 마이크 SE, −5~−25 dB, 연산 약 47%↓(2차 자료) | [요약](papers/2025-DroFiT.md) |
 | End-to-End Direction-Aware Keyword Spotting with Spatial Priors in Noisy Environments | Wang, Zhang, Gao, Mou, Xu (Midea) | arXiv 2026 | 시뮬레이션(코퍼스 미확인) | 공간 인코더+DOA 사전 임베딩 다채널 스트리밍 KWS | [요약](papers/2026-Direction-Aware-KWS-Spatial-Priors.md) |
 | KWDOA: Adapted Dataset for Detection of the Direction of Arrival of the Keyword | Beneš, Šmídl | CAINE 2023 | KWDOA | Speech Commands 4ch 시뮬레이션, 키워드+방향 동시 과제 제안 | [요약](papers/2023-KWDOA.md) |
+| Listen Before Act: Audio-Conditioned Robot Manipulation with ListenVLA | Fan, Xu, Xia 외 | arXiv 2026 | LIBERO-Audio, 실제 로봇 3과제 | GR00T N1.7 기반 오디오 조건화 VLA, 평균 66.25% vs HEAR 33.00% | [요약](papers/2026-ListenVLA.md) |
+| End-to-End Multi-Look Keyword Spotting | Yu, Ji, Wu, Su, Yu (Tencent) | Interspeech 2020 | 내부 원거리 잡음 데이터 | 다방향 신경망 향상+KWS 공동 학습, multi-beam 대비 개선 | [요약](papers/2020-Multi-Look-KWS.md) |
+| Augmented Latent Features of DNN-Based ASR for Motor-Driven Robots | Lee, Chang | Applied Sciences 2020 (arXiv 2018) | 자체 휴머노이드 녹음(미확인) | 모터 on/off 상태를 bottleneck 잠재 특징으로 ASR에 입력 | [요약](papers/2020-Motor-State-Latent-ASR.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -148,3 +153,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-11-26](daily/2026-11-26.md)
 - [2026-11-27](daily/2026-11-27.md)
 - [2026-11-28](daily/2026-11-28.md)
+- [2026-11-30](daily/2026-11-30.md)
