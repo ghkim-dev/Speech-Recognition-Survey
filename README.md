@@ -58,6 +58,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | KWDOA | 영어 | Speech Commands 기반, 약 111 GB | PyroomAcoustics 시뮬레이션, 원형 4ch(57 mm), DOA 정답 | 저가 어레이 로봇의 키워드 검출+화자 방향 추정 | CC BY 4.0 | 공개 (LINDAT) | CAINE 2023 | [상세](datasets/KWDOA.md) |
 | Reachy RENS | 음성 없음(모터 잡음) | 미확인 (참여자당 약 60초) | Reachy Mini 대기·동작 모터 잡음, 크라우드소싱 16 kHz | 휴머노이드 ego-noise 증강·억제 학습 | CC BY 4.0 (카드 기준) | 공개 (Hugging Face 개인 계정) | 없음 | [상세](datasets/Reachy-RENS.md) |
 | LIBERO-Audio | 미확인 | 8과제, 시연 960 에피소드 | LIBERO 시뮬레이션+소리 단서 | 소리 기반 조작 VLA 평가 | 미확인 | 미확인 | ListenVLA (arXiv 2026) | [상세](datasets/LIBERO-Audio.md) |
+| RoboVox | 프랑스어 | 화자 78명, 대화 2,219건(발화 약 11,000개, 평균 3.6초) | 이동 로봇 E4 탑재 마이크 4개+근접 기준, 1/2/3 m, 8채널 | 로봇 탑재 마이크 원거리 화자 인식·열화 분석 | 미확인 | 신청 (공식 사이트 등록, HF gated) | LREC-COLING 2024 | [상세](datasets/RoboVox.md) |
+| AAU 원거리 화자 식별(협동 로봇) | 미확인 | 화자 6명, 3시간 이상 | 잡음 실내, 마이크 어레이 | 협동 로봇 명령 권한 제어 | 미확인 | 미확인 (Underline 보조자료) | RO-MAN 2021 | [상세](datasets/BotX-Far-Field-SpeakerID.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -120,6 +122,12 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Listen Before Act: Audio-Conditioned Robot Manipulation with ListenVLA | Fan, Xu, Xia 외 | arXiv 2026 | LIBERO-Audio, 실제 로봇 3과제 | GR00T N1.7 기반 오디오 조건화 VLA, 평균 66.25% vs HEAR 33.00% | [요약](papers/2026-ListenVLA.md) |
 | End-to-End Multi-Look Keyword Spotting | Yu, Ji, Wu, Su, Yu (Tencent) | Interspeech 2020 | 내부 원거리 잡음 데이터 | 다방향 신경망 향상+KWS 공동 학습, multi-beam 대비 개선 | [요약](papers/2020-Multi-Look-KWS.md) |
 | Augmented Latent Features of DNN-Based ASR for Motor-Driven Robots | Lee, Chang | Applied Sciences 2020 (arXiv 2018) | 자체 휴머노이드 녹음(미확인) | 모터 on/off 상태를 bottleneck 잠재 특징으로 ASR에 입력 | [요약](papers/2020-Motor-State-Latent-ASR.md) |
+| Late Breaking Results: Audio-Language-Action Models with Direct Speech Conditioning (Speech-π0.5) | Nan 외 7명 | arXiv 2026 | LIBERO (TTS 음성 명령) | 고정 Whisper-large-v3 → 32 토큰으로 π0.5에 음성 직접 입력, ASR 파이프라인 대비 지연 약 1/3 | [요약](papers/2026-Speech-Pi05.md) |
+| DOANet | Qayyum, Hassan, Anika 외 | EURASIP JASMP 2020 | SP Cup 2019(DREGON) | raw audio 1D dilated CNN으로 드론 탑재 DOA 추정, 잡음 제거 불필요 | [요약](papers/2020-DOANet.md) |
+| Monaural Speech Enhancement on Drone via Adapter Based Transfer Learning | Chen, Bi, Lai, Ma | IWAENC 2024 | 드론 잡음(미확인) | 고정 FRCRN+주파수 bottleneck adapter로 드론 기종 적응 | [요약](papers/2024-Drone-SE-Adapter.md) |
+| RoboVox | MohammadAmini 외 | LREC-COLING 2024 | RoboVox | 이동 로봇 탑재 마이크 원거리 화자 인식 벤치마크 | [요약](papers/2024-RoboVox.md) |
+| Why Talk to People When You Can Talk to Robots? | Humblot-Renaux, Li, Chrysostomou | RO-MAN 2021 | 자체(6명, 3시간+) | 협동 로봇 원거리 화자 식별, CNN vs ResNet-18 신뢰도 | [요약](papers/2021-Far-Field-Speaker-ID-Cobot.md) |
+| Self-Supervised Voice Denoising Network for Multi-Scenario HRI | Li, Xu, Zeng, Wang | Biomimetics 2025 | 합성 혼합 잡음 | binaural 2어레이+자기지도 잡음 제거로 VLA 음성 명령 품질 개선 | [요약](papers/2025-Self-Supervised-Voice-Denoising-HRI.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -154,3 +162,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-11-27](daily/2026-11-27.md)
 - [2026-11-28](daily/2026-11-28.md)
 - [2026-11-30](daily/2026-11-30.md)
+- [2026-12-01](daily/2026-12-01.md)
