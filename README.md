@@ -60,6 +60,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | LIBERO-Audio | 미확인 | 8과제, 시연 960 에피소드 | LIBERO 시뮬레이션+소리 단서 | 소리 기반 조작 VLA 평가 | 미확인 | 미확인 | ListenVLA (arXiv 2026) | [상세](datasets/LIBERO-Audio.md) |
 | RoboVox | 프랑스어 | 화자 78명, 대화 2,219건(발화 약 11,000개, 평균 3.6초) | 이동 로봇 E4 탑재 마이크 4개+근접 기준, 1/2/3 m, 8채널 | 로봇 탑재 마이크 원거리 화자 인식·열화 분석 | 미확인 | 신청 (공식 사이트 등록, HF gated) | LREC-COLING 2024 | [상세](datasets/RoboVox.md) |
 | AAU 원거리 화자 식별(협동 로봇) | 미확인 | 화자 6명, 3시간 이상 | 잡음 실내, 마이크 어레이 | 협동 로봇 명령 권한 제어 | 미확인 | 미확인 (Underline 보조자료) | RO-MAN 2021 | [상세](datasets/BotX-Far-Field-SpeakerID.md) |
+| IROS 2021 대화 기반 내비게이션 | 영어 | 미확인 (전사-계획 쌍, 궤적-명령 쌍) | 실내 건물 내비게이션 대화(오디오 포함 여부 미확인) | 음성 대화 → 이동 로봇 계획, ASR 오류 강건 언어 이해 | 미확인 | IEEE DataPort 등록(파일 미업로드 표시, 미확인) | IROS 2021 | [상세](datasets/Dialogue-Driven-Navigation-IROS21.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -126,6 +127,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | DOANet | Qayyum, Hassan, Anika 외 | EURASIP JASMP 2020 | SP Cup 2019(DREGON) | raw audio 1D dilated CNN으로 드론 탑재 DOA 추정, 잡음 제거 불필요 | [요약](papers/2020-DOANet.md) |
 | Monaural Speech Enhancement on Drone via Adapter Based Transfer Learning | Chen, Bi, Lai, Ma | IWAENC 2024 | 드론 잡음(미확인) | 고정 FRCRN+주파수 bottleneck adapter로 드론 기종 적응 | [요약](papers/2024-Drone-SE-Adapter.md) |
 | RoboVox | MohammadAmini 외 | LREC-COLING 2024 | RoboVox | 이동 로봇 탑재 마이크 원거리 화자 인식 벤치마크 | [요약](papers/2024-RoboVox.md) |
+| Partially Adaptive Multichannel Joint Reduction of Ego-noise and Environmental Noise | Fang, Wittmer, Twiefel, Wermter, Gerkmann | ICASSP 2023 | 자체(NAO 머리 마이크, TIMIT+DEMAND, 미확인) | VAE-NMF에서 ego-noise 사전은 고정·환경 잡음은 적응 | [요약](papers/2023-Partially-Adaptive-Ego-Noise-Reduction.md) |
+| Talk the talk and walk the walk | Ilyevsky, Johansen, Siskind | IROS 2021 | IROS 2021 대화 기반 내비게이션 | 잡음 ASR에 강건한 대화→이동 계획, 실로봇 39회 중 21회 완전 성공 | [요약](papers/2021-Talk-the-Talk-Walk-the-Walk.md) |
+| Team HYU ASML ROBOVOX SP Cup 2024 System Description | Choi 외 (한양대) | arXiv 2024 (SP Cup 2024) | RoboVox | ResNet+ECAPA-TDNN, 증강, 리더보드 2위 EER 6.46% | [요약](papers/2024-SPCup2024-HYU-RoboVox.md) |
+| RoboVox Far Field Speaker Recognition: Data Augmentation with Pretrained Models | Dip 외 (RUET) | arXiv 2024 | RoboVox | 등록 음성 잡음 증강, EER 13.44→12.79% | [요약](papers/2024-RoboVox-Augmentation-Pretrained.md) |
 | Why Talk to People When You Can Talk to Robots? | Humblot-Renaux, Li, Chrysostomou | RO-MAN 2021 | 자체(6명, 3시간+) | 협동 로봇 원거리 화자 식별, CNN vs ResNet-18 신뢰도 | [요약](papers/2021-Far-Field-Speaker-ID-Cobot.md) |
 | Self-Supervised Voice Denoising Network for Multi-Scenario HRI | Li, Xu, Zeng, Wang | Biomimetics 2025 | 합성 혼합 잡음 | binaural 2어레이+자기지도 잡음 제거로 VLA 음성 명령 품질 개선 | [요약](papers/2025-Self-Supervised-Voice-Denoising-HRI.md) |
 
@@ -163,3 +168,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-11-28](daily/2026-11-28.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-12-01](daily/2026-12-01.md)
+- [2026-12-02](daily/2026-12-02.md)
