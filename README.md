@@ -61,6 +61,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | RoboVox | 프랑스어 | 화자 78명, 대화 2,219건(발화 약 11,000개, 평균 3.6초) | 이동 로봇 E4 탑재 마이크 4개+근접 기준, 1/2/3 m, 8채널 | 로봇 탑재 마이크 원거리 화자 인식·열화 분석 | 미확인 | 신청 (공식 사이트 등록, HF gated) | LREC-COLING 2024 | [상세](datasets/RoboVox.md) |
 | AAU 원거리 화자 식별(협동 로봇) | 미확인 | 화자 6명, 3시간 이상 | 잡음 실내, 마이크 어레이 | 협동 로봇 명령 권한 제어 | 미확인 | 미확인 (Underline 보조자료) | RO-MAN 2021 | [상세](datasets/BotX-Far-Field-SpeakerID.md) |
 | IROS 2021 대화 기반 내비게이션 | 영어 | 미확인 (전사-계획 쌍, 궤적-명령 쌍) | 실내 건물 내비게이션 대화(오디오 포함 여부 미확인) | 음성 대화 → 이동 로봇 계획, ASR 오류 강건 언어 이해 | 미확인 | IEEE DataPort 등록(파일 미업로드 표시, 미확인) | IROS 2021 | [상세](datasets/Dialogue-Driven-Navigation-IROS21.md) |
+| SSLR (Idiap) | 영어(AMI 재녹음, 사람 화자분 미확인) | AMI 재녹음 약 25시간+사람 화자+잡음(합계 24시간 이상, 출처 간 불일치) | Pepper 머리 4마이크(cardioid) 48 kHz, ego-noise·겹친 발화, 3D 위치 정답 | 휴머노이드형 로봇 다중 화자 검출·위치 추정 | EULA 비상업 연구 전용 | 신청 (Zenodo Restricted) | ICRA 2018 | [상세](datasets/SSLR.md) |
+| Alpha-mini ASC | 중국어 | 키워드 학습 9.4시간(나머지 미확인) | UBTECH 휴머노이드 4마이크, 로봇 에코·기계 잡음, 2~4 m 재녹음 | 휴머노이드 웨이크워드·음원 위치 추정, barge-in | 미확인 | 챌린지 등록(현재 가능 여부 미확인), 베이스라인 GitHub | IEEE SLT 2021 | [상세](datasets/Alpha-mini-ASC.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -133,6 +135,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | RoboVox Far Field Speaker Recognition: Data Augmentation with Pretrained Models | Dip 외 (RUET) | arXiv 2024 | RoboVox | 등록 음성 잡음 증강, EER 13.44→12.79% | [요약](papers/2024-RoboVox-Augmentation-Pretrained.md) |
 | Why Talk to People When You Can Talk to Robots? | Humblot-Renaux, Li, Chrysostomou | RO-MAN 2021 | 자체(6명, 3시간+) | 협동 로봇 원거리 화자 식별, CNN vs ResNet-18 신뢰도 | [요약](papers/2021-Far-Field-Speaker-ID-Cobot.md) |
 | Self-Supervised Voice Denoising Network for Multi-Scenario HRI | Li, Xu, Zeng, Wang | Biomimetics 2025 | 합성 혼합 잡음 | binaural 2어레이+자기지도 잡음 제거로 VLA 음성 명령 품질 개선 | [요약](papers/2025-Self-Supervised-Voice-Denoising-HRI.md) |
+| Deep Neural Networks for Multiple Speaker Detection and Localization | He, Motlicek, Odobez (Idiap) | IEEE ICRA 2018 | SSLR | Pepper 4마이크 GCC 특징 신경망 다중 화자 검출·위치 추정, 공간 스펙트럼 대비 큰 개선(5° 기준) | [요약](papers/2018-DNN-Multi-Speaker-Localization-Pepper.md) |
+| IEEE SLT 2021 Alpha-mini Speech Challenge: Open Datasets, Tracks, Rules and Baselines | Fu, Yao, He 외 (UBTECH·NWPU·Idiap) | IEEE SLT 2021 (arXiv 2011.02198) | Alpha-mini ASC | 휴머노이드 KWS·SSL 챌린지, 잡음보다 로봇 자기 발화 에코가 더 큰 난제 | [요약](papers/2021-Alpha-mini-Speech-Challenge.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -169,3 +173,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-12-01](daily/2026-12-01.md)
 - [2026-12-02](daily/2026-12-02.md)
+- [2026-12-03](daily/2026-12-03.md)
