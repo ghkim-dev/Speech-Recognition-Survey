@@ -63,6 +63,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | IROS 2021 대화 기반 내비게이션 | 영어 | 미확인 (전사-계획 쌍, 궤적-명령 쌍) | 실내 건물 내비게이션 대화(오디오 포함 여부 미확인) | 음성 대화 → 이동 로봇 계획, ASR 오류 강건 언어 이해 | 미확인 | IEEE DataPort 등록(파일 미업로드 표시, 미확인) | IROS 2021 | [상세](datasets/Dialogue-Driven-Navigation-IROS21.md) |
 | SSLR (Idiap) | 영어(AMI 재녹음, 사람 화자분 미확인) | AMI 재녹음 약 25시간+사람 화자+잡음(합계 24시간 이상, 출처 간 불일치) | Pepper 머리 4마이크(cardioid) 48 kHz, ego-noise·겹친 발화, 3D 위치 정답 | 휴머노이드형 로봇 다중 화자 검출·위치 추정 | EULA 비상업 연구 전용 | 신청 (Zenodo Restricted) | ICRA 2018 | [상세](datasets/SSLR.md) |
 | Alpha-mini ASC | 중국어 | 키워드 학습 9.4시간(나머지 미확인) | UBTECH 휴머노이드 4마이크, 로봇 에코·기계 잡음, 2~4 m 재녹음 | 휴머노이드 웨이크워드·음원 위치 추정, barge-in | 미확인 | 챌린지 등록(현재 가능 여부 미확인), 베이스라인 GitHub | IEEE SLT 2021 | [상세](datasets/Alpha-mini-ASC.md) |
+| MuMMER (Idiap) | 미확인 | 1시간 29분, 33클립(1~4분) | Pepper 다자 HRI(퀴즈·잡담·길 안내), Kinect v2·D435·Pepper 영상, 얼굴·신원 주석, 오디오 포함 여부 출처상 모순 | 로봇 시점 다자 대화 화자 추적·재식별, 응답 대상 판단 | EULA 비상업 연구 전용 | 신청 (Zenodo Restricted) | IEEE RO-MAN 2020 | [상세](datasets/MuMMER.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -137,6 +138,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Self-Supervised Voice Denoising Network for Multi-Scenario HRI | Li, Xu, Zeng, Wang | Biomimetics 2025 | 합성 혼합 잡음 | binaural 2어레이+자기지도 잡음 제거로 VLA 음성 명령 품질 개선 | [요약](papers/2025-Self-Supervised-Voice-Denoising-HRI.md) |
 | Deep Neural Networks for Multiple Speaker Detection and Localization | He, Motlicek, Odobez (Idiap) | IEEE ICRA 2018 | SSLR | Pepper 4마이크 GCC 특징 신경망 다중 화자 검출·위치 추정, 공간 스펙트럼 대비 큰 개선(5° 기준) | [요약](papers/2018-DNN-Multi-Speaker-Localization-Pepper.md) |
 | IEEE SLT 2021 Alpha-mini Speech Challenge: Open Datasets, Tracks, Rules and Baselines | Fu, Yao, He 외 (UBTECH·NWPU·Idiap) | IEEE SLT 2021 (arXiv 2011.02198) | Alpha-mini ASC | 휴머노이드 KWS·SSL 챌린지, 잡음보다 로봇 자기 발화 에코가 더 큰 난제 | [요약](papers/2021-Alpha-mini-Speech-Challenge.md) |
+| Joint Localization and Classification of Multiple Sound Sources Using a Multi-task Neural Network | He, Motlicek, Odobez (Idiap) | Interspeech 2018 | SSLR 계열 Pepper 실녹음 | 방향별 음원 존재+음성/비음성 동시 출력, 순차 파이프라인 대비 분류 0.80/0.68→0.96/0.89 | [요약](papers/2018-Multi-Task-SSL-Speech-Classification-Pepper.md) |
+| Adaptation of Multiple Sound Source Localization Neural Networks with Weak Supervision and Domain-Adversarial Training | He, Motlicek, Odobez (Idiap) | IEEE ICASSP 2019 | SSLR | 시뮬레이션→실제 Pepper 적응, 음원 개수 약지도는 유효·DANN은 효과 없음 | [요약](papers/2019-SSL-Adaptation-Weak-Supervision.md) |
+| Open-Set Ego-Noise Separation for Legged-Robot Audition via Annotation-Free Adaptation and Pretrained-Model Transfer | Shoda 외 (U. Tokyo) | arXiv 2609.07440 (2026) | 자체(Unitree G1·Go1) | 라벨 없는 ego-noise 채굴 + 범용 분리 모델 전이, 코드·체크포인트 공개 | [요약](papers/2026-Open-Set-Ego-Noise-Separation-Legged-Robot.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -174,3 +178,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-01](daily/2026-12-01.md)
 - [2026-12-02](daily/2026-12-02.md)
 - [2026-12-03](daily/2026-12-03.md)
+- [2026-12-04](daily/2026-12-04.md)
