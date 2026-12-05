@@ -64,6 +64,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | SSLR (Idiap) | 영어(AMI 재녹음, 사람 화자분 미확인) | AMI 재녹음 약 25시간+사람 화자+잡음(합계 24시간 이상, 출처 간 불일치) | Pepper 머리 4마이크(cardioid) 48 kHz, ego-noise·겹친 발화, 3D 위치 정답 | 휴머노이드형 로봇 다중 화자 검출·위치 추정 | EULA 비상업 연구 전용 | 신청 (Zenodo Restricted) | ICRA 2018 | [상세](datasets/SSLR.md) |
 | Alpha-mini ASC | 중국어 | 키워드 학습 9.4시간(나머지 미확인) | UBTECH 휴머노이드 4마이크, 로봇 에코·기계 잡음, 2~4 m 재녹음 | 휴머노이드 웨이크워드·음원 위치 추정, barge-in | 미확인 | 챌린지 등록(현재 가능 여부 미확인), 베이스라인 GitHub | IEEE SLT 2021 | [상세](datasets/Alpha-mini-ASC.md) |
 | MuMMER (Idiap) | 미확인 | 1시간 29분, 33클립(1~4분) | Pepper 다자 HRI(퀴즈·잡담·길 안내), Kinect v2·D435·Pepper 영상, 얼굴·신원 주석, 오디오 포함 여부 출처상 모순 | 로봇 시점 다자 대화 화자 추적·재식별, 응답 대상 판단 | EULA 비상업 연구 전용 | 신청 (Zenodo Restricted) | IEEE RO-MAN 2020 | [상세](datasets/MuMMER.md) |
+| Treble10 | 영어 (LibriSpeech 합성) | RIR 3,000개 이상, 방 10곳 | 가구 배치 방 하이브리드 파동·기하 시뮬레이션, mono·HOA8·6ch 기기 RIR + 잔향 음성 | 가정 로봇·스마트 기기 원거리 ASR 증강·잔향 제거 | CC BY-NC-SA 4.0 | 공개 (Hugging Face) | arXiv 2025 (2510.23141) | [상세](datasets/Treble10.md) |
+| FFASR | 영어 | 비공개 테스트 15,637 발화·9조건(논문, 블로그 수치와 불일치) | 무향 원천 음성+시뮬레이션 RIR, 근접/원거리 SNR 3단계/이동 화자 | 원거리·이동 화자 ASR 모델 선택(WER·RTFx) | 테스트 비공개, 이용 조건 미확인 | 리더보드 제출 (HF Space) | arXiv 2026 (2609.38897) | [상세](datasets/FFASR.md) |
+| CI-AVSR | 광둥어(참고용) | 4,984 샘플·8.3시간, 명령 200종, 화자 30명 (+잡음 증강 10배) | 차량 명령 음성+입술 영상 | 차량 실내 시청각 명령 인식 | 저장소 CC0-1.0(데이터 적용 여부 미확인) | 공개 (Kaggle/GitHub) | LREC 2022 | [상세](datasets/CI-AVSR.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -141,6 +144,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Joint Localization and Classification of Multiple Sound Sources Using a Multi-task Neural Network | He, Motlicek, Odobez (Idiap) | Interspeech 2018 | SSLR 계열 Pepper 실녹음 | 방향별 음원 존재+음성/비음성 동시 출력, 순차 파이프라인 대비 분류 0.80/0.68→0.96/0.89 | [요약](papers/2018-Multi-Task-SSL-Speech-Classification-Pepper.md) |
 | Adaptation of Multiple Sound Source Localization Neural Networks with Weak Supervision and Domain-Adversarial Training | He, Motlicek, Odobez (Idiap) | IEEE ICASSP 2019 | SSLR | 시뮬레이션→실제 Pepper 적응, 음원 개수 약지도는 유효·DANN은 효과 없음 | [요약](papers/2019-SSL-Adaptation-Weak-Supervision.md) |
 | Open-Set Ego-Noise Separation for Legged-Robot Audition via Annotation-Free Adaptation and Pretrained-Model Transfer | Shoda 외 (U. Tokyo) | arXiv 2609.07440 (2026) | 자체(Unitree G1·Go1) | 라벨 없는 ego-noise 채굴 + 범용 분리 모델 전이, 코드·체크포인트 공개 | [요약](papers/2026-Open-Set-Ego-Noise-Separation-Legged-Robot.md) |
+| Treble10: A high-quality dataset for far-field speech recognition, dereverberation, and enhancement | Mullins, Götz, Bezzam, Zheng, Nielsen (Treble·HF) | arXiv 2025 | Treble10 | 하이브리드 시뮬레이션 RIR 3,000개+잔향 LibriSpeech, 원거리 ASR·잔향 제거 기준 데이터 | [요약](papers/2025-Treble10.md) |
+| FFASR: Benchmarking Far-Field ASR using High-Fidelity Simulated RIRs | 미확인 (Treble·HF) | arXiv 2026 | FFASR | 비공개 테스트·요인 분리 9조건 원거리 ASR 리더보드, 저 SNR WER이 근접의 수 배 | [요약](papers/2026-FFASR.md) |
+| CI-AVSR: A Cantonese Audio-Visual Speech Dataset for In-car Command Recognition | Dai 외 (HKUST) | LREC 2022 | CI-AVSR | 차량 명령 시청각 인식, 시각 추가 시 개선·잡음 조건은 여전히 어려움 | [요약](papers/2022-CI-AVSR.md) |
+| Vision-Language Models on the Edge for Real-Time Robotic Perception | Ahmad, Hafeez, Zaidi (Leeds) | arXiv 2026 (2601.14921) | 자체 G1 Q&A 200쌍 | G1 4마이크→ASR→엣지 VLM→TTS, 11B 엣지 지연 5%↓·2B 1초 미만 | [요약](papers/2026-VLM-Edge-Unitree-G1.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -179,3 +186,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-02](daily/2026-12-02.md)
 - [2026-12-03](daily/2026-12-03.md)
 - [2026-12-04](daily/2026-12-04.md)
+- [2026-12-05](daily/2026-12-05.md)
