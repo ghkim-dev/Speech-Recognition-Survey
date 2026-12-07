@@ -69,6 +69,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | CI-AVSR | 광둥어(참고용) | 4,984 샘플·8.3시간, 명령 200종, 화자 30명 (+잡음 증강 10배) | 차량 명령 음성+입술 영상 | 차량 실내 시청각 명령 인식 | 저장소 CC0-1.0(데이터 적용 여부 미확인) | 공개 (Kaggle/GitHub) | LREC 2022 | [상세](datasets/CI-AVSR.md) |
 | RIR-Mega-Speech | 영어 (LibriSpeech 합성) | 약 117.5시간·53,230파일, RIR 약 5,000개(카드는 풀 1만 개) | 시뮬레이션 RIR 컨볼루션, 파일별 RT60·DRR·C50 메타데이터, 깨끗한/잔향 짝 | 방 음향 조건별 로봇 ASR 열화 분석·잔향 증강 | 음성 CC BY 4.0, RIR MIT(표기 엇갈림) | 공개 (Hugging Face) | arXiv 2026 (2601.19949) | [상세](datasets/RIR-Mega-Speech.md) |
 | Whisper-RIR-Mega | 영어 (LibriSpeech test-clean) | 짝 2,000쌍(테스트 1,600) | 발화당 RIR-Mega RIR 1개, RT60·DRR 구간별 WER | 엣지 ASR 모델 잔향 민감도 빠른 비교 | 미확인(동일 원천 CC BY 4.0 추정) | 공개 (HF + 리더보드 Space) | arXiv 2026 (2603.02252) | [상세](datasets/Whisper-RIR-Mega.md) |
+| 로봇 중의적 음성 명령 (Sasu 외) | 영어(미확인) | 중의적 발화 1,540개 | 운율에 따라 의도가 바뀌는 조작 명령, goal/detail 토큰 라벨 | 음성 직접 입력 VLA의 운율 기반 의도 해석 평가 | 미확인 | 미확인 | Interspeech 2025 | [상세](datasets/Prosody-Ambiguous-Robot-Instructions.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -152,6 +153,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Vision-Language Models on the Edge for Real-Time Robotic Perception | Ahmad, Hafeez, Zaidi (Leeds) | arXiv 2026 (2601.14921) | 자체 G1 Q&A 200쌍 | G1 4마이크→ASR→엣지 VLM→TTS, 11B 엣지 지연 5%↓·2B 1초 미만 | [요약](papers/2026-VLM-Edge-Unitree-G1.md) |
 | RIR-Mega-Speech: A Reverberant Speech Corpus with Comprehensive Acoustic Metadata | Goswami | arXiv 2026 (2601.19949) | RIR-Mega-Speech | Whisper-small WER 5.20→7.70%(상대 48%↑), RT60↑·DRR<0 dB에서 급격히 악화 | [요약](papers/2026-RIR-Mega-Speech.md) |
 | Whisper-RIR-Mega: Paired Clean-Reverberant Benchmark | Goswami | arXiv 2026 (2603.02252) | Whisper-RIR-Mega | Whisper 5종 reverb penalty 2.31~15.50%p(v3), 판본 간 수치 불일치 | [요약](papers/2026-Whisper-RIR-Mega.md) |
+| Talking to Robots: A Practical Examination of Speech Foundation Models for HRI Applications | Pekarek Rosin, Wermter 외 | ICSR 2025 워크숍 (arXiv 2508.17753) | 공개 8종(Cleft, Pitt 등) | ASR 4종 HRI 난점별 비교, Parakeet-TDT 평균 10~50% 우위, 짧은 발화 환각 | [요약](papers/2025-Talking-to-Robots-Speech-Foundation-Models-HRI.md) |
+| Enhancing Speech Instruction Understanding and Disambiguation in Robotics via Speech Prosody | Sasu 외 | Interspeech 2025 | 로봇 중의적 음성 명령 | 운율로 goal/detail 의도 분류 95.79%, LLM 작업 계획 선택 71.96% | [요약](papers/2025-Speech-Prosody-Robot-Instruction-Disambiguation.md) |
+| NAVIR: Neuromorphic AVSR for Robust HRI on Edge Hardware | 미확인 | arXiv 2026 (2609.24391) | 산업 명령 코퍼스(미확인) | Akida 뉴로모픽 칩 AVSR, WER 약 1.5%, 연산량 기준 에너지 13배 이점 | [요약](papers/2026-NAVIR.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -192,3 +196,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-04](daily/2026-12-04.md)
 - [2026-12-05](daily/2026-12-05.md)
 - [2026-12-06](daily/2026-12-06.md)
+- [2026-12-07](daily/2026-12-07.md)
