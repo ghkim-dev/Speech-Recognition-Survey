@@ -70,6 +70,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | RIR-Mega-Speech | 영어 (LibriSpeech 합성) | 약 117.5시간·53,230파일, RIR 약 5,000개(카드는 풀 1만 개) | 시뮬레이션 RIR 컨볼루션, 파일별 RT60·DRR·C50 메타데이터, 깨끗한/잔향 짝 | 방 음향 조건별 로봇 ASR 열화 분석·잔향 증강 | 음성 CC BY 4.0, RIR MIT(표기 엇갈림) | 공개 (Hugging Face) | arXiv 2026 (2601.19949) | [상세](datasets/RIR-Mega-Speech.md) |
 | Whisper-RIR-Mega | 영어 (LibriSpeech test-clean) | 짝 2,000쌍(테스트 1,600) | 발화당 RIR-Mega RIR 1개, RT60·DRR 구간별 WER | 엣지 ASR 모델 잔향 민감도 빠른 비교 | 미확인(동일 원천 CC BY 4.0 추정) | 공개 (HF + 리더보드 Space) | arXiv 2026 (2603.02252) | [상세](datasets/Whisper-RIR-Mega.md) |
 | 로봇 중의적 음성 명령 (Sasu 외) | 영어(미확인) | 중의적 발화 1,540개 | 운율에 따라 의도가 바뀌는 조작 명령, goal/detail 토큰 라벨 | 음성 직접 입력 VLA의 운율 기반 의도 해석 평가 | 미확인 | 미확인 | Interspeech 2025 | [상세](datasets/Prosody-Ambiguous-Robot-Instructions.md) |
+| MeDial-Speech | 영어 | 111시간+, 대화 581건 | Pepper WoZ 로봇-환자 + 의사-환자(Teams) 상담, 전사·화자 역할 주석 | 돌봄·의료 서비스 로봇 대화 ASR, 화자 역할 분리 | 비상업 무료(논문 기준) | 공개 (Hugging Face) | arXiv 2026 (2605.26747) | [상세](datasets/MeDial-Speech.md) |
+| WheelArm WoZ | 영어(추정) | 파일럿 53회·5명 | 휠체어 장착 Kinova 팔 WoZ, RGB-D·대화 오디오·IMU·자세·관절 동기화 | 대화형 로봇 팔 제어·중의성 되묻기 | 미확인 | 채택 시 공개 예정(현재 미확인) | arXiv 2026 (2601.16870) | [상세](datasets/WheelArm-WoZ.md) |
+| VoiceStick | 프랑스어(참고용) | 4,219 발화·29쌍 | 혼합현실 드론 안내자-조종자 자발 음성 명령 | 드론 자발 음성 의도 인식 | 미확인 | 공개 (Zenodo) | CORIA-TALN 2026 | [상세](datasets/VoiceStick.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -155,7 +158,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Whisper-RIR-Mega: Paired Clean-Reverberant Benchmark | Goswami | arXiv 2026 (2603.02252) | Whisper-RIR-Mega | Whisper 5종 reverb penalty 2.31~15.50%p(v3), 판본 간 수치 불일치 | [요약](papers/2026-Whisper-RIR-Mega.md) |
 | Talking to Robots: A Practical Examination of Speech Foundation Models for HRI Applications | Pekarek Rosin, Wermter 외 | ICSR 2025 워크숍 (arXiv 2508.17753) | 공개 8종(Cleft, Pitt 등) | ASR 4종 HRI 난점별 비교, Parakeet-TDT 평균 10~50% 우위, 짧은 발화 환각 | [요약](papers/2025-Talking-to-Robots-Speech-Foundation-Models-HRI.md) |
 | Enhancing Speech Instruction Understanding and Disambiguation in Robotics via Speech Prosody | Sasu 외 | Interspeech 2025 | 로봇 중의적 음성 명령 | 운율로 goal/detail 의도 분류 95.79%, LLM 작업 계획 선택 71.96% | [요약](papers/2025-Speech-Prosody-Robot-Instruction-Disambiguation.md) |
-| NAVIR: Neuromorphic AVSR for Robust HRI on Edge Hardware | 미확인 | arXiv 2026 (2609.24391) | 산업 명령 코퍼스(미확인) | Akida 뉴로모픽 칩 AVSR, WER 약 1.5%, 연산량 기준 에너지 13배 이점 | [요약](papers/2026-NAVIR.md) |
+| NAVIR: Neuromorphic AVSR for Robust HRI on Edge Hardware | 미확인 | arXiv 2026 (2609.24391) | GRID, 자체 명령 코퍼스(비공개) | Akida 뉴로모픽 칩 AVSR, GRID 잡음 WER 14.0%/3.3%(음성 단독 22.5%/11.8%), 에너지 13배 이점(추정) | [요약](papers/2026-NAVIR.md) |
+| A Dataset of Robot-Patient and Doctor-Patient Medical Dialogues for Spoken Language Processing Tasks | Cuayáhuitl, Jang (Lincoln) | arXiv 2026 (2605.26747) | MeDial-Speech | Pepper WoZ 의료 상담 음성 111시간+, LLM 정확도 71.1~74.7%·과신 경향 | [요약](papers/2026-MeDial-Speech.md) |
+| A Multimodal Data Collection Framework for Dialogue-Driven Assistive Robotics to Clarify Ambiguities | Liu, Babaiasl 외 (SLU) | arXiv 2026 (2601.16870) | WheelArm WoZ | 대화로 명령 중의성 해소하는 보조 로봇 팔 WoZ 수집 프레임워크, 조이스틱보다 선호 | [요약](papers/2026-WheelArm-WoZ-Pilot.md) |
+| VoiceStick: un corpus de parole spontanée pour le guidage vocal de drones | 미확인 | CORIA-TALN 2026 | VoiceStick | 프랑스어 드론 자발 음성 명령 코퍼스, 후속 E2E 의도 인식 82% | [요약](papers/2026-VoiceStick.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -197,3 +203,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-05](daily/2026-12-05.md)
 - [2026-12-06](daily/2026-12-06.md)
 - [2026-12-07](daily/2026-12-07.md)
+- [2026-12-08](daily/2026-12-08.md)
