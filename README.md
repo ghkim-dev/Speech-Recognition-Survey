@@ -73,6 +73,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | MeDial-Speech | 영어 | 111시간+, 대화 581건 | Pepper WoZ 로봇-환자 + 의사-환자(Teams) 상담, 전사·화자 역할 주석 | 돌봄·의료 서비스 로봇 대화 ASR, 화자 역할 분리 | 비상업 무료(논문 기준) | 공개 (Hugging Face) | arXiv 2026 (2605.26747) | [상세](datasets/MeDial-Speech.md) |
 | WheelArm WoZ | 영어(추정) | 파일럿 53회·5명 | 휠체어 장착 Kinova 팔 WoZ, RGB-D·대화 오디오·IMU·자세·관절 동기화 | 대화형 로봇 팔 제어·중의성 되묻기 | 미확인 | 채택 시 공개 예정(현재 미확인) | arXiv 2026 (2601.16870) | [상세](datasets/WheelArm-WoZ.md) |
 | VoiceStick | 프랑스어(참고용) | 4,219 발화·29쌍 | 혼합현실 드론 안내자-조종자 자발 음성 명령 | 드론 자발 음성 의도 인식 | 미확인 | 공개 (Zenodo) | CORIA-TALN 2026 | [상세](datasets/VoiceStick.md) |
+| ARI 다국어 로봇 명령 (Andriella 외) | 유럽 5개 언어(목록 미확인) | 미확인 | PAL ARI 탑재 마이크, 외장 커버 유/무 두 조건 | 로봇 기구 설계가 ASR·의도 인식에 미치는 영향, 다국어 명령 ASR | 미확인 | 미확인 | ACM/IEEE HRI 2024 | [상세](datasets/ARI-Multilingual-Robot-Instructions.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -162,6 +163,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | A Dataset of Robot-Patient and Doctor-Patient Medical Dialogues for Spoken Language Processing Tasks | Cuayáhuitl, Jang (Lincoln) | arXiv 2026 (2605.26747) | MeDial-Speech | Pepper WoZ 의료 상담 음성 111시간+, LLM 정확도 71.1~74.7%·과신 경향 | [요약](papers/2026-MeDial-Speech.md) |
 | A Multimodal Data Collection Framework for Dialogue-Driven Assistive Robotics to Clarify Ambiguities | Liu, Babaiasl 외 (SLU) | arXiv 2026 (2601.16870) | WheelArm WoZ | 대화로 명령 중의성 해소하는 보조 로봇 팔 WoZ 수집 프레임워크, 조이스틱보다 선호 | [요약](papers/2026-WheelArm-WoZ-Pilot.md) |
 | VoiceStick: un corpus de parole spontanée pour le guidage vocal de drones | 미확인 | CORIA-TALN 2026 | VoiceStick | 프랑스어 드론 자발 음성 명령 코퍼스, 후속 E2E 의도 인식 82% | [요약](papers/2026-VoiceStick.md) |
+| Human-robot conversation with multiple participants in noisy public spaces | Lala, Inoue, Kawahara 외 (교토대) | arXiv 2026 (2609.00648) | 없음(엑스포 현장 시연) | 어레이 1개로 음성 강화+채널 선택+증분 ASR, ERICA 경청·Teleco 이동 아바타, 2025 오사카 엑스포 | [요약](papers/2026-Multi-Party-HRI-Noisy-Public-Spaces.md) |
+| SVA: Towards Speech-Enabled Vision-Language-Action Model | 미확인 | Pattern Recognition 2025 | CALVIN, CALVIN-E | 음성+시각+고유수용 통합 임베딩 VLA, 자유 형식 음성 명령에도 높은 성공률 | [요약](papers/2025-SVA-Speech-Enabled-VLA.md) |
+| Dataset and Evaluation of ASR for Multi-lingual Intent Recognition on Social Robots | Andriella, Ros, Ellinson, Gannot, Lemaignan | ACM/IEEE HRI 2024 | ARI 다국어 로봇 명령 | Vosk·Whisper·Google·Riva WER 비교, 커버 유/무, Rasa 의도 인식 | [요약](papers/2024-ARI-Multilingual-ASR-Intent.md) |
+| Casting Everything to Online API Services? A Survey of Integrating Localized Speech Recognition Models in Robotic Systems | Li, Li, Schijve, Hu, Barakova | ICSR 2026 (arXiv 2607.11792) | 해당 없음(서베이) | 클라우드 ASR 의존 문제와 로컬·ROS·하이브리드 배치 정리 | [요약](papers/2026-Localized-ASR-Robotics-Survey.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -204,3 +209,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-06](daily/2026-12-06.md)
 - [2026-12-07](daily/2026-12-07.md)
 - [2026-12-08](daily/2026-12-08.md)
+- [2026-12-09](daily/2026-12-09.md)
