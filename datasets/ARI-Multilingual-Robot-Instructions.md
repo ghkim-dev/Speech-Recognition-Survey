@@ -7,4 +7,5 @@
 - **라이선스/연구 이용**: 미확인
 - **접근 방식**: 미확인 (공개 저장소 링크를 찾지 못함)
 - **주요 사용 논문**: [Dataset and Evaluation of Automatic Speech Recognition for Multi-lingual Intent Recognition on Social Robots (ACM/IEEE HRI 2024)](../papers/2024-ARI-Multilingual-ASR-Intent.md)
+- **관련 항목**: 같은 ARI 로봇 실녹음 분리 데이터셋 [ARImulti-mic](ARImulti-mic.md) (Bar-Ilan, IEEE DataPort)
 - **출처**: https://www.iiia.csic.es/~raquel.ros/publications/2024_HRI_Andriella_dataset.pdf , https://cris.biu.ac.il/en/publications/dataset-and-evaluation-of-automatic-speech-recognition-for-multi-/

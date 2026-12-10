@@ -1,0 +1,12 @@
+# ARImulti-mic: 휴머노이드 로봇 ARI 실녹음 음성 데이터셋 (Bar-Ilan Univ., 2023)
+- **언어**: 영어 (LibriSpeech test-clean 발화를 스피커로 재생해 재녹음)
+- **규모**: test-clean 화자 40명 중 36명(남 19·여 17) 사용, 잔향 조건별 2화자 혼합 200개. 압축 파일 약 4.87GB. 전체 시간은 미확인
+- **녹음 환경**: Bar-Ilan 대학 음향 실험실. 실험실 중앙에 PAL Robotics ARI를 두고, 앞쪽 반경 약 1m·2m 두 반원 위에 스피커 배치. 잔향 시간 350ms(회의실 수준)와 600ms(강의실 수준) 두 조건
+- **마이크**: ARI 몸통 안쪽, 바닥에서 80cm 높이에 들어 있는 ReSpeaker 4-Mic Array v2.0 (4채널)
+- **특징**: 두 가지 혼합 방식을 제공. (1) 두 발화를 실제로 동시에 재생해 녹음, (2) 각각 따로 녹음한 뒤 직접 섞어 SI-SDR을 계산할 수 있게 한 것. 겹침 비율은 25~50%에서 무작위
+- **Physical AI 활용 포인트**: 시뮬레이션으로 학습한 화자 분리·VAD·ASR 모델이 실제 휴머노이드 탑재 마이크에서도 통하는지 확인(sim-to-real). 로봇 몸체 안에 들어간 마이크와 거리(1m/2m)·잔향 조건별 비교. 4채널이라 다채널 모델 개발에도 쓸 수 있음
+- **라이선스/연구 이용**: 미확인 (IEEE DataPort 기본 조건으로 보임, 페이지 직접 확인 못 함)
+- **접근 방식**: IEEE DataPort (DOI 10.21227/kyt6-zp69), 다운로드에 로그인 필요. 무료 여부는 미확인
+- **주요 사용 논문**: [Single-microphone speaker separation and voice activity detection in noisy and reverberant environments (EURASIP JASM 2025)](../papers/2025-Sep-TFAnet-ARImulti-mic.md)
+- **관련 항목**: 같은 ARI 로봇을 쓴 [ARI 다국어 로봇 명령 데이터셋](ARI-Multilingual-Robot-Instructions.md)(HRI 2024, Bar-Ilan 공동 저자)
+- **출처**: https://ieee-dataport.org/documents/arimulti-mic-real-world-speech-recordings-humanoid-robot-ari , https://cris.biu.ac.il/en/datasets/arimulti-mic-real-world-speech-recordings-on-a-humanoid-robot-ari/ , https://docs.pal-robotics.com/25.01/hardware/microphone.html
