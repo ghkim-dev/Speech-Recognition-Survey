@@ -75,6 +75,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | VoiceStick | 프랑스어(참고용) | 4,219 발화·29쌍 | 혼합현실 드론 안내자-조종자 자발 음성 명령 | 드론 자발 음성 의도 인식 | 미확인 | 공개 (Zenodo) | CORIA-TALN 2026 | [상세](datasets/VoiceStick.md) |
 | ARI 다국어 로봇 명령 (Andriella 외) | 유럽 5개 언어(목록 미확인) | 미확인 | PAL ARI 탑재 마이크, 외장 커버 유/무 두 조건 | 로봇 기구 설계가 ASR·의도 인식에 미치는 영향, 다국어 명령 ASR | 미확인 | 미확인 | ACM/IEEE HRI 2024 | [상세](datasets/ARI-Multilingual-Robot-Instructions.md) |
 | ARImulti-mic | 영어 (LibriSpeech test-clean 재생) | 2화자 혼합 잔향 조건별 200개, 약 4.87GB | Bar-Ilan 음향 실험실, ARI 몸통 ReSpeaker 4-mic, RT60 350/600ms, 거리 1m/2m | 휴머노이드 탑재 마이크 화자 분리·VAD sim-to-real 평가 | 미확인 | IEEE DataPort (로그인) | EURASIP JASM 2025 | [상세](datasets/ARImulti-mic.md) |
+| PhysiOmniDuplex-Bench | 중국어 중심 (중–영·표준어–광둥어 통역 포함) | 1,507 세션 | 리테일·식음료·접수 공간, 로봇 녹화+배치 녹화+배우 연기+생성 미디어, 원음/잡음 제거본 | 서비스 로봇 다화자 귀속·개입 타이밍·전이중 상호작용 평가 | 코드 Apache-2.0, 데이터 미확인 | 공개 (Hugging Face) | arXiv 2026 | [상세](datasets/PhysiOmniDuplex-Bench.md) |
+| WHAMR! | 영어 (WSJ0) | 혼합 20k/5k/3k (약 30/8/5시간) | WHAM! 카페·식당 실녹음 잡음 + pyroomacoustics 합성 잔향, 2화자 | 로봇 ASR 앞단 분리·잔향 제거 시뮬레이션 기준 | 잡음 CC BY-NC 4.0, 음성 LDC | 스크립트 공개 + LDC(WSJ0) | ICASSP 2020 | [상세](datasets/WHAMR.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -170,6 +172,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Casting Everything to Online API Services? A Survey of Integrating Localized Speech Recognition Models in Robotic Systems | Li, Li, Schijve, Hu, Barakova | ICSR 2026 (arXiv 2607.11792) | 해당 없음(서베이) | 클라우드 ASR 의존 문제와 로컬·ROS·하이브리드 배치 정리 | [요약](papers/2026-Localized-ASR-Robotics-Survey.md) |
 | Single-microphone speaker separation and VAD in noisy and reverberant environments | Opochinsky, Moradi, Gannot | EURASIP JASM 2025 | ARImulti-mic | Sep-TFAnet(VAD) 분리, 휴머노이드 실녹음으로 일반화 평가 | [요약](papers/2025-Sep-TFAnet-ARImulti-mic.md) |
 | Multimodal Speech Recognition for Language-Guided Embodied Agents | Chang 외 | Interspeech 2023 | ALFRED 합성 음성 | 시각 맥락으로 가려진 단어 최대 30% 더 복원, 작업 완료율 향상 | [요약](papers/2023-Multimodal-ASR-Embodied-Agents.md) |
+| PhysiOmniDuplex-Bench | Kang Feng 외 (AgiBot) | arXiv 2026 | PhysiOmniDuplex-Bench | 상용 실시간 전이중 API 5종을 물리 서비스 환경 세션으로 비교 | [요약](papers/2026-PhysiOmniDuplex-Bench.md) |
+| WHAMR!: Noisy and Reverberant Single-Channel Speech Separation | Maciejewski, Wichern, McQuinn, Le Roux | ICASSP 2020 | WHAMR! | 잡음+잔향 2화자 분리 벤치마크, cascade 학습 비교 | [요약](papers/2020-WHAMR.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -214,3 +218,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-08](daily/2026-12-08.md)
 - [2026-12-09](daily/2026-12-09.md)
 - [2026-12-10](daily/2026-12-10.md)
+- [2026-12-11](daily/2026-12-11.md)
