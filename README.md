@@ -77,6 +77,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | ARImulti-mic | 영어 (LibriSpeech test-clean 재생) | 2화자 혼합 잔향 조건별 200개, 약 4.87GB | Bar-Ilan 음향 실험실, ARI 몸통 ReSpeaker 4-mic, RT60 350/600ms, 거리 1m/2m | 휴머노이드 탑재 마이크 화자 분리·VAD sim-to-real 평가 | 미확인 | IEEE DataPort (로그인) | EURASIP JASM 2025 | [상세](datasets/ARImulti-mic.md) |
 | PhysiOmniDuplex-Bench | 중국어 중심 (중–영·표준어–광둥어 통역 포함) | 1,507 세션 | 리테일·식음료·접수 공간, 로봇 녹화+배치 녹화+배우 연기+생성 미디어, 원음/잡음 제거본 | 서비스 로봇 다화자 귀속·개입 타이밍·전이중 상호작용 평가 | 코드 Apache-2.0, 데이터 미확인 | 공개 (Hugging Face) | arXiv 2026 | [상세](datasets/PhysiOmniDuplex-Bench.md) |
 | WHAMR! | 영어 (WSJ0) | 혼합 20k/5k/3k (약 30/8/5시간) | WHAM! 카페·식당 실녹음 잡음 + pyroomacoustics 합성 잔향, 2화자 | 로봇 ASR 앞단 분리·잔향 제거 시뮬레이션 기준 | 잡음 CC BY-NC 4.0, 음성 LDC | 스크립트 공개 + LDC(WSJ0) | ICASSP 2020 | [상세](datasets/WHAMR.md) |
+| LibriMix | 영어 (LibriSpeech) | Libri2Mix 212/58/11/11시간(train-360/100/dev/test) | LibriSpeech 2·3화자 혼합 + WHAM! 실녹음 잡음, 잔향 없음 | 무료 분리·잡음 제거 앞단 학습 | 스크립트 MIT, 잡음 CC BY-NC 4.0 | 공개 (스크립트로 생성) | arXiv 2020 | [상세](datasets/LibriMix.md) |
+| SMS-WSJ | 영어 (WSJ0·WSJ1) | 2화자 혼합 33,561/982/1,332개 | 6채널 시뮬레이션 잔향 T60 200~500ms + 백색 잡음, 8kHz | 마이크 배열 기기의 분리+ASR 결합 기준 | 코드 MIT, 음성 LDC | 스크립트 공개 + LDC | arXiv 2019 | [상세](datasets/SMS-WSJ.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -174,6 +176,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Multimodal Speech Recognition for Language-Guided Embodied Agents | Chang 외 | Interspeech 2023 | ALFRED 합성 음성 | 시각 맥락으로 가려진 단어 최대 30% 더 복원, 작업 완료율 향상 | [요약](papers/2023-Multimodal-ASR-Embodied-Agents.md) |
 | PhysiOmniDuplex-Bench | Kang Feng 외 (AgiBot) | arXiv 2026 | PhysiOmniDuplex-Bench | 상용 실시간 전이중 API 5종을 물리 서비스 환경 세션으로 비교 | [요약](papers/2026-PhysiOmniDuplex-Bench.md) |
 | WHAMR!: Noisy and Reverberant Single-Channel Speech Separation | Maciejewski, Wichern, McQuinn, Le Roux | ICASSP 2020 | WHAMR! | 잡음+잔향 2화자 분리 벤치마크, cascade 학습 비교 | [요약](papers/2020-WHAMR.md) |
+| LibriMix: An Open-Source Dataset for Generalizable Speech Separation | Cosentino, Pariente, Cornell, Deleforge, Vincent | arXiv 2020 | LibriMix, WHAM! | 무료 분리 데이터셋, 교차 데이터셋 일반화 손실 감소 | [요약](papers/2020-LibriMix.md) |
+| SMS-WSJ: Database, performance measures, and baseline recipe | Drude, Heitkaemper, Boeddeker, Haeb-Umbach | arXiv 2019 | SMS-WSJ | 6채널 분리+인식 재현 가능 기준 레시피 | [요약](papers/2019-SMS-WSJ.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -219,3 +223,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-09](daily/2026-12-09.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-11](daily/2026-12-11.md)
+- [2026-12-12](daily/2026-12-12.md)
