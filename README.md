@@ -79,6 +79,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | WHAMR! | 영어 (WSJ0) | 혼합 20k/5k/3k (약 30/8/5시간) | WHAM! 카페·식당 실녹음 잡음 + pyroomacoustics 합성 잔향, 2화자 | 로봇 ASR 앞단 분리·잔향 제거 시뮬레이션 기준 | 잡음 CC BY-NC 4.0, 음성 LDC | 스크립트 공개 + LDC(WSJ0) | ICASSP 2020 | [상세](datasets/WHAMR.md) |
 | LibriMix | 영어 (LibriSpeech) | Libri2Mix 212/58/11/11시간(train-360/100/dev/test) | LibriSpeech 2·3화자 혼합 + WHAM! 실녹음 잡음, 잔향 없음 | 무료 분리·잡음 제거 앞단 학습 | 스크립트 MIT, 잡음 CC BY-NC 4.0 | 공개 (스크립트로 생성) | arXiv 2020 | [상세](datasets/LibriMix.md) |
 | SMS-WSJ | 영어 (WSJ0·WSJ1) | 2화자 혼합 33,561/982/1,332개 | 6채널 시뮬레이션 잔향 T60 200~500ms + 백색 잡음, 8kHz | 마이크 배열 기기의 분리+ASR 결합 기준 | 코드 MIT, 음성 LDC | 스크립트 공개 + LDC | arXiv 2019 | [상세](datasets/SMS-WSJ.md) |
+| BUT ReverbDB | 영어 (LibriSpeech·HUB5·NIST SRE 재녹음) | 실제 방 8곳 × 마이크 31개 (RIR 개수 미확인) | 실측 RIR + 배경 잡음 + 재녹음 음성 | 배치 현장 실측 RIR 증강·원거리 평가 | CC BY 4.0(JSTSP)/Apache 2.0(arXiv v1) 엇갈림, LDC 원천분 LDC 필요 | 공개 + 일부 LDC 조건 | IEEE JSTSP 2019 | [상세](datasets/BUT-ReverbDB.md) |
+| Libri-adhoc40 | 영어 (LibriSpeech) | 채널당 110시간 × 41채널 (학습 100 / dev 5 / test 5시간) | 사무실 T60 약 0.9초, 동기화 분산 마이크 40개 + 무향실 정답 | 다기기 분산 원거리 ASR·채널 선택 | GPL-3.0 (GitHub) | 공개 (dev·test, 학습셋 공개 여부 미확인) | arXiv 2021 / IEEE 2021 | [상세](datasets/Libri-adhoc40.md) |
+| JIBO Kids Corpus | 영어 (4~7세 아동) | 아동 110명, 21시간 | 교실에서 소셜 로봇 JIBO와 과제 수행, 2년 종단 | 아동 대상 소셜 로봇 ASR | CC BY 4.0 (검색 요약 기준) | 공개 (URL 미확인) | JASA Express Letters 2024 | [상세](datasets/JIBO-Kids.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -178,6 +181,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | WHAMR!: Noisy and Reverberant Single-Channel Speech Separation | Maciejewski, Wichern, McQuinn, Le Roux | ICASSP 2020 | WHAMR! | 잡음+잔향 2화자 분리 벤치마크, cascade 학습 비교 | [요약](papers/2020-WHAMR.md) |
 | LibriMix: An Open-Source Dataset for Generalizable Speech Separation | Cosentino, Pariente, Cornell, Deleforge, Vincent | arXiv 2020 | LibriMix, WHAM! | 무료 분리 데이터셋, 교차 데이터셋 일반화 손실 감소 | [요약](papers/2020-LibriMix.md) |
 | SMS-WSJ: Database, performance measures, and baseline recipe | Drude, Heitkaemper, Boeddeker, Haeb-Umbach | arXiv 2019 | SMS-WSJ | 6채널 분리+인식 재현 가능 기준 레시피 | [요약](papers/2019-SMS-WSJ.md) |
+| Building and Evaluation of a Real Room Impulse Response Dataset | Szöke, Skácel, Mošner, Paliesek, Černocký | IEEE JSTSP 2019 | BUT ReverbDB | 실측 RIR 소량 ≈ 대량 합성 RIR, 둘을 합치면 최고 | [요약](papers/2019-BUT-ReverbDB.md) |
+| Libri-adhoc40: A dataset collected from synchronized ad-hoc microphone arrays | Guan, Zhang 외 | arXiv 2021 / IEEE 2021 | Libri-adhoc40 | 동기화 분산 40채널 실녹음, 10→40채널 WER 상대 46.6% 감소 | [요약](papers/2021-Libri-adhoc40.md) |
+| The JIBO Kids Corpus | Shankar, Alwan 외 | JASA Express Letters 2024 | JIBO Kids Corpus | 소셜 로봇-아동 교실 상호작용 종단 음성 공개 | [요약](papers/2024-JIBO-Kids-Corpus.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -224,3 +230,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-11](daily/2026-12-11.md)
 - [2026-12-12](daily/2026-12-12.md)
+- [2026-12-13](daily/2026-12-13.md)
