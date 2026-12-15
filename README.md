@@ -83,6 +83,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Libri-adhoc40 | 영어 (LibriSpeech) | 채널당 110시간 × 41채널 (학습 100 / dev 5 / test 5시간) | 사무실 T60 약 0.9초, 동기화 분산 마이크 40개 + 무향실 정답 | 다기기 분산 원거리 ASR·채널 선택 | GPL-3.0 (GitHub) | 공개 (dev·test, 학습셋 공개 여부 미확인) | arXiv 2021 / IEEE 2021 | [상세](datasets/Libri-adhoc40.md) |
 | JIBO Kids Corpus | 영어 (4~7세 아동) | 아동 110명, 21시간 | 교실에서 소셜 로봇 JIBO와 과제 수행, 2년 종단 | 아동 대상 소셜 로봇 ASR | CC BY 4.0 (검색 요약 기준) | 공개 (URL 미확인) | JASA Express Letters 2024 | [상세](datasets/JIBO-Kids.md) |
 | OCSC (Ohio Child Speech Corpus) | 영어 (4~9세 아동) | 아동 303명, 7개 과제 (총 시간 미확인) | 과학관 내 연구실, 약 60% 세션에 소셜 로봇 Jibo 참여 | 로봇 유무에 따른 아동 발화 비교·소셜 로봇 아동 ASR | TalkBank 무료 이용·인용 의무 (CC 표기 미확인) | 공개 (TalkBank-CHILDES) | Speech Communication 2025 | [상세](datasets/OCSC.md) |
+| MyST (My Science Tutor) | 영어 (3~5학년 아동) | 약 470시간·1,371명 (LDC 기준, 출처별 393~499시간) | 가상 과학 튜터와 음성 대화, 공식 분할 제공 | 아동 ASR 사전 적응용 대규모 대화 데이터 | 비상업 연구 무료(CC 종류 미확인), 상업 별도 | LDC (LDC2021S05) | LREC-COLING 2024, WOCCI 2025 | [상세](datasets/MyST.md) |
+| CSLU Kids' Speech v1.1 (OGI Kids) | 영어 (유치원~10학년) | 약 1,100명, 화자당 8~10분 (총 시간 미확인) | 학교 녹음, 낭독+자발 발화, 16 kHz | 연령별 아동 ASR·명령어형 발화 평가 | LDC CSLU Agreement (비용 미확인) | LDC (LDC2007S18) | ICSLP 2000, WOCCI 2025 | [상세](datasets/CSLU-Kids.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -187,6 +189,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | The JIBO Kids Corpus | Shankar, Alwan 외 | JASA Express Letters 2024 | JIBO Kids Corpus | 소셜 로봇-아동 교실 상호작용 종단 음성 공개 | [요약](papers/2024-JIBO-Kids-Corpus.md) |
 | The Ohio Child Speech Corpus | Wagner 외 | Speech Communication 2025 | OCSC | 4~9세 303명 공개, 로봇 존재 시 발화량 증가 | [요약](papers/2025-Ohio-Child-Speech-Corpus.md) |
 | Child Speech Recognition in Human-Robot Interaction: Problem Solved? | Janssens, Belpaeme 외 | ICSR 2024 (arXiv 2404.17394) | 2017 NAO 아동 녹음 (공개 미확인) | Whisper가 상용 ASR 대비 우수, 문장 정답률 60.3% | [요약](papers/2024-Child-Speech-Recognition-HRI-Problem-Solved.md) |
+| My Science Tutor (MyST) – A Large Corpus of Children's Conversational Speech | Pradhan, Cole, Ward | LREC-COLING 2024 | MyST | 가상 튜터 대화 아동 음성 약 400시간 공개 | [요약](papers/2024-MyST-Corpus.md) |
+| Benchmarking Training Paradigms, Dataset Composition, and Model Scaling for Child ASR in ESPnet | Ying, Shankar 외 | WOCCI 2025 (arXiv 2508.16576) | MyST, CSLU Kids (OGI) | flat-start가 SSL 성인 편향 완화, 약 1B에서 성능 포화 | [요약](papers/2025-ESPnet-Child-ASR-Benchmark.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -235,3 +239,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-12](daily/2026-12-12.md)
 - [2026-12-13](daily/2026-12-13.md)
 - [2026-12-14](daily/2026-12-14.md)
+- [2026-12-15](daily/2026-12-15.md)
