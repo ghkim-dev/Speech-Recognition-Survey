@@ -85,6 +85,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | OCSC (Ohio Child Speech Corpus) | 영어 (4~9세 아동) | 아동 303명, 7개 과제 (총 시간 미확인) | 과학관 내 연구실, 약 60% 세션에 소셜 로봇 Jibo 참여 | 로봇 유무에 따른 아동 발화 비교·소셜 로봇 아동 ASR | TalkBank 무료 이용·인용 의무 (CC 표기 미확인) | 공개 (TalkBank-CHILDES) | Speech Communication 2025 | [상세](datasets/OCSC.md) |
 | MyST (My Science Tutor) | 영어 (3~5학년 아동) | 약 470시간·1,371명 (LDC 기준, 출처별 393~499시간) | 가상 과학 튜터와 음성 대화, 공식 분할 제공 | 아동 ASR 사전 적응용 대규모 대화 데이터 | 비상업 연구 무료(CC 종류 미확인), 상업 별도 | LDC (LDC2021S05) | LREC-COLING 2024, WOCCI 2025 | [상세](datasets/MyST.md) |
 | CSLU Kids' Speech v1.1 (OGI Kids) | 영어 (유치원~10학년) | 약 1,100명, 화자당 8~10분 (총 시간 미확인) | 학교 녹음, 낭독+자발 발화, 16 kHz | 연령별 아동 ASR·명령어형 발화 평가 | LDC CSLU Agreement (비용 미확인) | LDC (LDC2007S18) | ICSLP 2000, WOCCI 2025 | [상세](datasets/CSLU-Kids.md) |
+| CMU Kids Corpus | 영어 (6~11세 아동) | 76명·5,180발화 (총 시간 미확인) | 읽기 지도용 문장 낭독, 읽기 오류 포함 | 저연령 아동 낭독형 상호작용 평가 | LDC CMU Kids Agreement(연구·개발 한정) | LDC (LDC97S63) | lhotse 레시피 | [상세](datasets/CMU-Kids.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -191,6 +192,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Child Speech Recognition in Human-Robot Interaction: Problem Solved? | Janssens, Belpaeme 외 | ICSR 2024 (arXiv 2404.17394) | 2017 NAO 아동 녹음 (공개 미확인) | Whisper가 상용 ASR 대비 우수, 문장 정답률 60.3% | [요약](papers/2024-Child-Speech-Recognition-HRI-Problem-Solved.md) |
 | My Science Tutor (MyST) – A Large Corpus of Children's Conversational Speech | Pradhan, Cole, Ward | LREC-COLING 2024 | MyST | 가상 튜터 대화 아동 음성 약 400시간 공개 | [요약](papers/2024-MyST-Corpus.md) |
 | Benchmarking Training Paradigms, Dataset Composition, and Model Scaling for Child ASR in ESPnet | Ying, Shankar 외 | WOCCI 2025 (arXiv 2508.16576) | MyST, CSLU Kids (OGI) | flat-start가 SSL 성인 편향 완화, 약 1B에서 성능 포화 | [요약](papers/2025-ESPnet-Child-ASR-Benchmark.md) |
+| Benchmarking Children's ASR with Supervised and Self-supervised Speech Foundation Models | Fan, Shankar, Alwan | Interspeech 2024 (arXiv 2406.10507) | MyST, CSLU Kids (OGI) | SFM 아동 ASR 벤치마크, 작은 모델은 PEFT보다 전체 미세조정 유리, PIF 손실 | [요약](papers/2024-Benchmarking-Child-ASR-Speech-Foundation-Models.md) |
+| Kid-Whisper | Attia, Liu, Ai, Demszky, Espy-Wilson | AIES 2024 (arXiv 2309.07927) | MyST, CSLU Kids | MyST 정제로 Whisper 아동 WER 13.9→9.1%(Small) | [요약](papers/2024-Kid-Whisper.md) |
+| ChildVox | Feng 외 | arXiv 2026 (2605.29257) | 아동 데이터셋 17개 | 출생~학령기 아동 음향 벤치마크, SSL·Whisper·LALM 비교 | [요약](papers/2026-ChildVox.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -240,3 +244,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-13](daily/2026-12-13.md)
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-15](daily/2026-12-15.md)
+- [2026-12-16](daily/2026-12-16.md)
