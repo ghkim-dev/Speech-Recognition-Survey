@@ -86,6 +86,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | MyST (My Science Tutor) | 영어 (3~5학년 아동) | 약 470시간·1,371명 (LDC 기준, 출처별 393~499시간) | 가상 과학 튜터와 음성 대화, 공식 분할 제공 | 아동 ASR 사전 적응용 대규모 대화 데이터 | 비상업 연구 무료(CC 종류 미확인), 상업 별도 | LDC (LDC2021S05) | LREC-COLING 2024, WOCCI 2025 | [상세](datasets/MyST.md) |
 | CSLU Kids' Speech v1.1 (OGI Kids) | 영어 (유치원~10학년) | 약 1,100명, 화자당 8~10분 (총 시간 미확인) | 학교 녹음, 낭독+자발 발화, 16 kHz | 연령별 아동 ASR·명령어형 발화 평가 | LDC CSLU Agreement (비용 미확인) | LDC (LDC2007S18) | ICSLP 2000, WOCCI 2025 | [상세](datasets/CSLU-Kids.md) |
 | CMU Kids Corpus | 영어 (6~11세 아동) | 76명·5,180발화 (총 시간 미확인) | 읽기 지도용 문장 낭독, 읽기 오류 포함 | 저연령 아동 낭독형 상호작용 평가 | LDC CMU Kids Agreement(연구·개발 한정) | LDC (LDC97S63) | lhotse 레시피 | [상세](datasets/CMU-Kids.md) |
+| MATCH Corpus | 영어 (고령자·청년 성인) | 50명·447대화 (배포판 46명, 오디오 8.4 GB, 총 시간 미확인) | 9종 음성 대화 시스템과의 예약 대화, 대화 행위·인지 검사 주석 | 고령 사용자 대화 행동·ASR 적응 평가(돌봄 로봇) | MATCH 라이선스(CC BY-NC-SA 2.5 유사, 비상업) | 공개 (에든버러 대학) | Language Resources and Evaluation 2010 | [상세](datasets/MATCH-Corpus.md) |
+| DementiaBank Pitt | 영어 (고령자, 알츠하이머·대조군) | ASR용 약 33시간·292명 (2차 자료 기준) | 임상 면담, 그림 묘사 등 4개 과제 | 고령자 자발 발화 ASR + 인지 상태 모니터링 | 컨소시엄 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2022, arXiv 2407.13782 | [상세](datasets/DementiaBank-Pitt.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -195,6 +197,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Benchmarking Children's ASR with Supervised and Self-supervised Speech Foundation Models | Fan, Shankar, Alwan | Interspeech 2024 (arXiv 2406.10507) | MyST, CSLU Kids (OGI) | SFM 아동 ASR 벤치마크, 작은 모델은 PEFT보다 전체 미세조정 유리, PIF 손실 | [요약](papers/2024-Benchmarking-Child-ASR-Speech-Foundation-Models.md) |
 | Kid-Whisper | Attia, Liu, Ai, Demszky, Espy-Wilson | AIES 2024 (arXiv 2309.07927) | MyST, CSLU Kids | MyST 정제로 Whisper 아동 WER 13.9→9.1%(Small) | [요약](papers/2024-Kid-Whisper.md) |
 | ChildVox | Feng 외 | arXiv 2026 (2605.29257) | 아동 데이터셋 17개 | 출생~학령기 아동 음향 벤치마크, SSL·Whisper·LALM 비교 | [요약](papers/2026-ChildVox.md) |
+| Conformer Based Elderly Speech Recognition System for Alzheimer's Disease Detection | Wang 외 (CUHK) | Interspeech 2022 (arXiv 2206.13232) | DementiaBank Pitt | NAS·LHUC·2-pass 재점수화, WER 13.6%p 감소, AD 검출 91.7% | [요약](papers/2022-Conformer-Elderly-ASR-AD-Detection.md) |
+| Self-supervised ASR Models and Features For Dysarthric and Elderly Speech Recognition | Hu, Liu 외 (CUHK) | arXiv 2024 (2407.13782, 게재지 미확인) | UASpeech, TORGO, DementiaBank Pitt, JCCOCC MoCA | SSL 특징 + 하이브리드 결합, 4과제 WER/CER 10~31% 상대 감소 | [요약](papers/2024-SSL-Dysarthric-Elderly-ASR.md) |
+| Elderly-Contextual Data Augmentation via Speech Synthesis for Elderly ASR | Lee 외 | IEEE SPL 2026 (arXiv 2604.24770) | 영어·한국어 70세 이상 고령자 음성 | LLM 패러프레이즈 + 고령자 참조 TTS, Whisper WER 최대 58.2% 감소 | [요약](papers/2026-Elderly-Contextual-Data-Augmentation.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -245,3 +250,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-15](daily/2026-12-15.md)
 - [2026-12-16](daily/2026-12-16.md)
+- [2026-12-17](daily/2026-12-17.md)
