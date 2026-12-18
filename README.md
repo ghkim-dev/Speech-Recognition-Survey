@@ -88,6 +88,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | CMU Kids Corpus | 영어 (6~11세 아동) | 76명·5,180발화 (총 시간 미확인) | 읽기 지도용 문장 낭독, 읽기 오류 포함 | 저연령 아동 낭독형 상호작용 평가 | LDC CMU Kids Agreement(연구·개발 한정) | LDC (LDC97S63) | lhotse 레시피 | [상세](datasets/CMU-Kids.md) |
 | MATCH Corpus | 영어 (고령자·청년 성인) | 50명·447대화 (배포판 46명, 오디오 8.4 GB, 총 시간 미확인) | 9종 음성 대화 시스템과의 예약 대화, 대화 행위·인지 검사 주석 | 고령 사용자 대화 행동·ASR 적응 평가(돌봄 로봇) | MATCH 라이선스(CC BY-NC-SA 2.5 유사, 비상업) | 공개 (에든버러 대학) | Language Resources and Evaluation 2010 | [상세](datasets/MATCH-Corpus.md) |
 | DementiaBank Pitt | 영어 (고령자, 알츠하이머·대조군) | ASR용 약 33시간·292명 (2차 자료 기준) | 임상 면담, 그림 묘사 등 4개 과제 | 고령자 자발 발화 ASR + 인지 상태 모니터링 | 컨소시엄 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2022, arXiv 2407.13782 | [상세](datasets/DementiaBank-Pitt.md) |
+| ADReSS 2020 | 영어 (고령자, AD·정상 균형) | 156명 (학습 108·테스트 48, 2차 자료 기준), 총 시간 미확인 | Pitt 부분집합, Cookie Theft 그림 묘사, 전처리·전사 제공 | 고령자 발화 ASR + 인지 선별 표준 벤치마크 | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2020 (arXiv 2004.06833) | [상세](datasets/ADReSS-2020.md) |
+| ADReSSo 2021 | 영어 (고령자) | 진단 학습 166·테스트 71명 (2차 자료), 진행 과제 규모 미확인 | 오디오만 제공(전사 없음), 그림 묘사·유창성 과제 | ASR→인지 판단 연쇄 평가(돌봄 로봇 구조와 동일) | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2021 (arXiv 2104.09356) | [상세](datasets/ADReSSo-2021.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -200,6 +202,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Conformer Based Elderly Speech Recognition System for Alzheimer's Disease Detection | Wang 외 (CUHK) | Interspeech 2022 (arXiv 2206.13232) | DementiaBank Pitt | NAS·LHUC·2-pass 재점수화, WER 13.6%p 감소, AD 검출 91.7% | [요약](papers/2022-Conformer-Elderly-ASR-AD-Detection.md) |
 | Self-supervised ASR Models and Features For Dysarthric and Elderly Speech Recognition | Hu, Liu 외 (CUHK) | arXiv 2024 (2407.13782, 게재지 미확인) | UASpeech, TORGO, DementiaBank Pitt, JCCOCC MoCA | SSL 특징 + 하이브리드 결합, 4과제 WER/CER 10~31% 상대 감소 | [요약](papers/2024-SSL-Dysarthric-Elderly-ASR.md) |
 | Elderly-Contextual Data Augmentation via Speech Synthesis for Elderly ASR | Lee 외 | IEEE SPL 2026 (arXiv 2604.24770) | 영어·한국어 70세 이상 고령자 음성 | LLM 패러프레이즈 + 고령자 참조 TTS, Whisper WER 최대 58.2% 감소 | [요약](papers/2026-Elderly-Contextual-Data-Augmentation.md) |
+| Alzheimer's Dementia Recognition through Spontaneous Speech: The ADReSS Challenge | Luz, Haider 외 | Interspeech 2020 (arXiv 2004.06833) | ADReSS 2020 | AD 분류·MMSE 회귀 공통 벤치마크, 34팀 참가 | [요약](papers/2020-ADReSS-Challenge.md) |
+| Detecting cognitive decline using speech only: The ADReSSo Challenge | Luz, Haider 외 | Interspeech 2021 (arXiv 2104.09356) | ADReSSo 2021 | 오디오만 사용 3과제, 기준선 AD 78.87%·MMSE RMSE 5.28 | [요약](papers/2021-ADReSSo-Challenge.md) |
+| Exploring Self-supervised Pre-trained ASR Models For Dysarthric and Elderly Speech Recognition | Hu, Liu, Meng 외 (CUHK) | ICASSP 2023 (arXiv 2302.14564) | UASpeech, DementiaBank Pitt | 도메인 적응 wav2vec2.0 + TDNN/Conformer 결합, UASpeech 22.56%·Pitt 18.17% | [요약](papers/2023-Exploring-SSL-Dysarthric-Elderly-ASR.md) |
+| Studying the Performance of Automatic Speech Recognition Systems on Older Adults | Escolano, Barrué, Picas, Alenyà (UPC) | RO-MAN 2024 TSAR 워크숍 | 자체(가정 이동 로봇 시나리오) | 고령자·원거리·단조 억양에서 ASR 성능 저하 | [요약](papers/2024-ASR-Performance-Older-Adults-Assistive-Robot.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -251,3 +257,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-15](daily/2026-12-15.md)
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-17](daily/2026-12-17.md)
+- [2026-12-18](daily/2026-12-18.md)
