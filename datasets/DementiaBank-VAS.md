@@ -1,0 +1,12 @@
+# DementiaBank Voice-Assistant (VAS) Corpus
+- **언어**: 영어 (미국 65세 이상 고령자)
+- **규모**: Liang 외 2022 기준 40명(정상 18·경도인지장애(MCI) 22), Alexa 명령 1,685개. 후속 ICASSP 2023(Kurtz 외)은 90명(정상·MCI·치매) 모집, CHI 2026(Cohn 외)은 83명의 명령 낭독 음성 분석으로 보고 — 공개 배포판의 정확한 화자 수·총 시간은 미확인
+- **녹음 환경/특징**: Amazon Alexa(음성 비서) 상호작용 녹음. 구조화된 프로토콜로 음성 명령, 인지 평가, 면담·설문 수집. 후속 연구에서는 명령 낭독(reading)·명령 생성(generation) 과제와 장기(longitudinal) 세션도 사용(2차 자료)
+- **Physical AI 활용 포인트**: 임상 면담(Pitt)이나 그림 묘사(ADReSS)가 아니라 **실제 기기에 내리는 짧은 음성 명령**이라 돌봄 로봇·스마트 스피커의 명령 인식 조건에 가장 가까운 영어 고령자 자료. 인지 상태별(정상/MCI/치매) ASR 오류 차이를 측정할 수 있음
+- **라이선스/연구 이용**: DementiaBank 인덱스에 "protected" 오디오로 표시 → 일반 DementiaBank 회원 자격 외 추가 승인이 필요할 가능성(미확인). 이용 시 코퍼스 참고문헌 인용 의무(TalkBank 규칙). 상업 이용 조건 미확인
+- **접근 방식**: 신청 (DementiaBank 회원 가입 후 VAS 페이지, 보호 데이터 접근 절차 미확인)
+- **주요 사용 논문**:
+  - Liang 외, "Evaluating voice-assistant commands for dementia detection", Computer Speech & Language 72:101297, 2022 — 163개 명령 특징, 융합 분류 68%, 특징 선택 후 DT/RF 80~90%, MMSE 회귀 RMSE 3.53
+  - Kurtz 외, "Early Detection of Cognitive Decline Using Voice Assistant Commands", ICASSP 2023 (DOI 10.1109/ICASSP49357.2023.10095825)
+  - Cohn 외, "Challenges in Automatic Speech Recognition for Adults with Cognitive Impairment", CHI 2026 (arXiv 2602.23436)
+- **출처**: https://talkbank.org/dementia/access/English/VAS.html , https://dementia.talkbank.org/access/0docs/Liang23.pdf , https://digitalcommons.dartmouth.edu/facoa/4123 (웹 검색 결과로 확인, talkbank.org·cs.dartmouth.edu 직접 접속 불가)

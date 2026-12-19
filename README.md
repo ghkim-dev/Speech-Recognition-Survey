@@ -90,6 +90,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | DementiaBank Pitt | 영어 (고령자, 알츠하이머·대조군) | ASR용 약 33시간·292명 (2차 자료 기준) | 임상 면담, 그림 묘사 등 4개 과제 | 고령자 자발 발화 ASR + 인지 상태 모니터링 | 컨소시엄 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2022, arXiv 2407.13782 | [상세](datasets/DementiaBank-Pitt.md) |
 | ADReSS 2020 | 영어 (고령자, AD·정상 균형) | 156명 (학습 108·테스트 48, 2차 자료 기준), 총 시간 미확인 | Pitt 부분집합, Cookie Theft 그림 묘사, 전처리·전사 제공 | 고령자 발화 ASR + 인지 선별 표준 벤치마크 | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2020 (arXiv 2004.06833) | [상세](datasets/ADReSS-2020.md) |
 | ADReSSo 2021 | 영어 (고령자) | 진단 학습 166·테스트 71명 (2차 자료), 진행 과제 규모 미확인 | 오디오만 제공(전사 없음), 그림 묘사·유창성 과제 | ASR→인지 판단 연쇄 평가(돌봄 로봇 구조와 동일) | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2021 (arXiv 2104.09356) | [상세](datasets/ADReSSo-2021.md) |
+| DementiaBank VAS | 영어 (65세 이상 고령자, 정상·MCI·치매) | 40명·명령 1,685개(Liang 2022), 후속 연구 83~90명 — 배포판 규모 미확인 | Amazon Alexa 음성 명령(낭독·생성), 인지 평가 동반 | 돌봄 로봇·스마트 스피커 명령 인식의 고령자·인지장애 조건 | DementiaBank "protected" 오디오, 연구 목적 (추가 승인·상업 조건 미확인) | 신청 (TalkBank) | CSL 2022, ICASSP 2023, CHI 2026 | [상세](datasets/DementiaBank-VAS.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -206,6 +207,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Detecting cognitive decline using speech only: The ADReSSo Challenge | Luz, Haider 외 | Interspeech 2021 (arXiv 2104.09356) | ADReSSo 2021 | 오디오만 사용 3과제, 기준선 AD 78.87%·MMSE RMSE 5.28 | [요약](papers/2021-ADReSSo-Challenge.md) |
 | Exploring Self-supervised Pre-trained ASR Models For Dysarthric and Elderly Speech Recognition | Hu, Liu, Meng 외 (CUHK) | ICASSP 2023 (arXiv 2302.14564) | UASpeech, DementiaBank Pitt | 도메인 적응 wav2vec2.0 + TDNN/Conformer 결합, UASpeech 22.56%·Pitt 18.17% | [요약](papers/2023-Exploring-SSL-Dysarthric-Elderly-ASR.md) |
 | Studying the Performance of Automatic Speech Recognition Systems on Older Adults | Escolano, Barrué, Picas, Alenyà (UPC) | RO-MAN 2024 TSAR 워크숍 | 자체(가정 이동 로봇 시나리오) | 고령자·원거리·단조 억양에서 ASR 성능 저하 | [요약](papers/2024-ASR-Performance-Older-Adults-Assistive-Robot.md) |
+| Early Detection of Cognitive Decline Using Voice Assistant Commands | Kurtz, Zhu 외, Liang | ICASSP 2023 | DementiaBank VAS | Alexa 명령으로 치매/MCI/정상 74.7%, 정상 vs MCI 62.8% | [요약](papers/2023-Voice-Assistant-Commands-Cognitive-Decline.md) |
+| Challenges in Automatic Speech Recognition for Adults with Cognitive Impairment | Cohn 외 | CHI 2026 (arXiv 2602.23436) | DementiaBank VAS (2차 자료) | 고령자 83명, 치매 집단 ASR 오류 유의 증가, 강도·음질·쉼 비율이 예측 변수 | [요약](papers/2026-ASR-Challenges-Cognitive-Impairment.md) |
+| Developing Conversational Speech Systems for Robots to Detect Speech Biomarkers of Cognition in People Living with Dementia | Perumandla, Bennett 외 | arXiv 2025 (2502.10896) | DementiaBank, Indiana 로봇 대화(비공개) | LLM 로봇 대화 + 음성 바이오마커 6종, MMSE와 중간 상관 | [요약](papers/2025-Robot-Speech-Biomarkers-Dementia.md) |
+| Evaluating a Multi-Agent Voice-Enabled Smart Speaker for Care Homes: A Safety-Focused Framework | Dehghani 외 (Hull) | arXiv 2026 (2603.23625) | 자체(요양원 음성 전사 330건) | Whisper+RAG 요양원 스피커, 안전 중심 종단 평가 | [요약](papers/2026-Care-Home-Voice-Smart-Speaker-Safety.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -258,3 +263,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-18](daily/2026-12-18.md)
+- [2026-12-19](daily/2026-12-19.md)
