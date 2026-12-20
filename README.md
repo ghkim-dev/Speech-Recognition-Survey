@@ -91,6 +91,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | ADReSS 2020 | 영어 (고령자, AD·정상 균형) | 156명 (학습 108·테스트 48, 2차 자료 기준), 총 시간 미확인 | Pitt 부분집합, Cookie Theft 그림 묘사, 전처리·전사 제공 | 고령자 발화 ASR + 인지 선별 표준 벤치마크 | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2020 (arXiv 2004.06833) | [상세](datasets/ADReSS-2020.md) |
 | ADReSSo 2021 | 영어 (고령자) | 진단 학습 166·테스트 71명 (2차 자료), 진행 과제 규모 미확인 | 오디오만 제공(전사 없음), 그림 묘사·유창성 과제 | ASR→인지 판단 연쇄 평가(돌봄 로봇 구조와 동일) | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2021 (arXiv 2104.09356) | [상세](datasets/ADReSSo-2021.md) |
 | DementiaBank VAS | 영어 (65세 이상 고령자, 정상·MCI·치매) | 40명·명령 1,685개(Liang 2022), 후속 연구 83~90명 — 배포판 규모 미확인 | Amazon Alexa 음성 명령(낭독·생성), 인지 평가 동반 | 돌봄 로봇·스마트 스피커 명령 인식의 고령자·인지장애 조건 | DementiaBank "protected" 오디오, 연구 목적 (추가 승인·상업 조건 미확인) | 신청 (TalkBank) | CSL 2022, ICASSP 2023, CHI 2026 | [상세](datasets/DementiaBank-VAS.md) |
+| VOTE400 (비영어 보조) | 한국어 (고령자) | 약 400시간 (대화 300·낭독 100), 화자 수 미확인 | 돌봄 로봇용 고령자 대화·낭독, 연령 기준 65/75세 이상 보고 엇갈림 | 돌봄 로봇 고령자 ASR 미세조정 | 비상업 연구 공개(논문 기준, 라이선스 명칭·현 배포 상태 미확인) | 공개 페이지 안내(절차 미확인) | arXiv 2021 / IROS 게재본 | [상세](datasets/VOTE400.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -211,6 +212,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Challenges in Automatic Speech Recognition for Adults with Cognitive Impairment | Cohn 외 | CHI 2026 (arXiv 2602.23436) | DementiaBank VAS (2차 자료) | 고령자 83명, 치매 집단 ASR 오류 유의 증가, 강도·음질·쉼 비율이 예측 변수 | [요약](papers/2026-ASR-Challenges-Cognitive-Impairment.md) |
 | Developing Conversational Speech Systems for Robots to Detect Speech Biomarkers of Cognition in People Living with Dementia | Perumandla, Bennett 외 | arXiv 2025 (2502.10896) | DementiaBank, Indiana 로봇 대화(비공개) | LLM 로봇 대화 + 음성 바이오마커 6종, MMSE와 중간 상관 | [요약](papers/2025-Robot-Speech-Biomarkers-Dementia.md) |
 | Evaluating a Multi-Agent Voice-Enabled Smart Speaker for Care Homes: A Safety-Focused Framework | Dehghani 외 (Hull) | arXiv 2026 (2603.23625) | 자체(요양원 음성 전사 330건) | Whisper+RAG 요양원 스피커, 안전 중심 종단 평가 | [요약](papers/2026-Care-Home-Voice-Smart-Speaker-Safety.md) |
+| Analyzing Multimodal Features of Spontaneous Voice Assistant Commands for MCI Detection | Lin 외, Liang (UMass Boston) | Interspeech 2024 (arXiv 2411.04158) | VAS 종단 데이터(35명) | 명령 생성 > 낭독, 융합 특징 평균 82%, 의도·오디오 특징이 텍스트보다 민감 | [요약](papers/2024-Spontaneous-VA-Commands-MCI.md) |
+| Exploiting Longitudinal Speech Sessions via Voice Assistant Systems for Early Detection of Cognitive Decline | Qi, Shi 외, Liang | IEEE HealthCom 2024 (arXiv 2410.12885) | 자체 VAS 종단(35명·243세션) | 18개월 7세션, 음향 특징 인지 변화 예측 F1 73.7% | [요약](papers/2024-Longitudinal-VAS-Cognitive-Decline.md) |
+| Cog-TiPRO | Qi, Zhu 외, Liang | arXiv 2025 (2505.17137) | VAS 종단 + 가정 일상 명령(15명) | LLM 프롬프트 개선 + 시간 모델링, MCI F1 72.67%(v1) | [요약](papers/2025-Cog-TiPRO.md) |
+| VOTE400: A Speech Dataset to Study Voice Interface for Elderly-Care | Jang 외 (ETRI, MINDs Lab) | arXiv 2021 / IROS 게재본 | VOTE400 | 한국어 고령자 400시간, 미세조정 ASR이 기존 대비 우수(수치 미확인) | [요약](papers/2021-VOTE400.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -264,3 +269,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-18](daily/2026-12-18.md)
 - [2026-12-19](daily/2026-12-19.md)
+- [2026-12-20](daily/2026-12-20.md)
