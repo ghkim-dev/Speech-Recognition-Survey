@@ -92,6 +92,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | ADReSSo 2021 | 영어 (고령자) | 진단 학습 166·테스트 71명 (2차 자료), 진행 과제 규모 미확인 | 오디오만 제공(전사 없음), 그림 묘사·유창성 과제 | ASR→인지 판단 연쇄 평가(돌봄 로봇 구조와 동일) | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2021 (arXiv 2104.09356) | [상세](datasets/ADReSSo-2021.md) |
 | DementiaBank VAS | 영어 (65세 이상 고령자, 정상·MCI·치매) | 40명·명령 1,685개(Liang 2022), 후속 연구 83~90명 — 배포판 규모 미확인 | Amazon Alexa 음성 명령(낭독·생성), 인지 평가 동반 | 돌봄 로봇·스마트 스피커 명령 인식의 고령자·인지장애 조건 | DementiaBank "protected" 오디오, 연구 목적 (추가 승인·상업 조건 미확인) | 신청 (TalkBank) | CSL 2022, ICASSP 2023, CHI 2026 | [상세](datasets/DementiaBank-VAS.md) |
 | VOTE400 (비영어 보조) | 한국어 (고령자) | 약 400시간 (대화 300·낭독 100), 화자 수 미확인 | 돌봄 로봇용 고령자 대화·낭독, 연령 기준 65/75세 이상 보고 엇갈림 | 돌봄 로봇 고령자 ASR 미세조정 | 비상업 연구 공개(논문 기준, 라이선스 명칭·현 배포 상태 미확인) | 공개 페이지 안내(절차 미확인) | arXiv 2021 / IROS 게재본 | [상세](datasets/VOTE400.md) |
+| SeniorTalk (비영어 보조) | 중국어 (75세 이상 초고령자) | 약 55.53시간, 대화 101건·202명 | 자연 대화, 성별·지역·연령 균형, 화자·전사·타임스탬프 주석 | 돌봄 로봇 초고령 사용자 ASR·화자 분리 | CC BY-NC-SA 4.0 (HF 미러 기준, 원본 미확인) | 공개 (Hugging Face) | NeurIPS 2025 D&B (arXiv 2503.16578) | [상세](datasets/SeniorTalk.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -216,6 +217,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Exploiting Longitudinal Speech Sessions via Voice Assistant Systems for Early Detection of Cognitive Decline | Qi, Shi 외, Liang | IEEE HealthCom 2024 (arXiv 2410.12885) | 자체 VAS 종단(35명·243세션) | 18개월 7세션, 음향 특징 인지 변화 예측 F1 73.7% | [요약](papers/2024-Longitudinal-VAS-Cognitive-Decline.md) |
 | Cog-TiPRO | Qi, Zhu 외, Liang | arXiv 2025 (2505.17137) | VAS 종단 + 가정 일상 명령(15명) | LLM 프롬프트 개선 + 시간 모델링, MCI F1 72.67%(v1) | [요약](papers/2025-Cog-TiPRO.md) |
 | VOTE400: A Speech Dataset to Study Voice Interface for Elderly-Care | Jang 외 (ETRI, MINDs Lab) | arXiv 2021 / IROS 게재본 | VOTE400 | 한국어 고령자 400시간, 미세조정 ASR이 기존 대비 우수(수치 미확인) | [요약](papers/2021-VOTE400.md) |
+| SeniorTalk | 미확인 (코드: flageval-baai) | NeurIPS 2025 D&B | SeniorTalk | 초고령자 대화 코퍼스, 4개 과제 기준선 | [요약](papers/2025-SeniorTalk.md) |
+| Situated Understanding of Errors in Older Adults' Interactions with Voice Assistants | Mahmood, Wang, Huang | ACM TACCESS 2026 | 자체(가정 15명·4주) | 고령자 음성 비서 오류·복구 현장 분석 | [요약](papers/2026-Older-Adults-VA-Errors-In-Home.md) |
+| Elderly-Contextual Data Augmentation via Speech Synthesis for Elderly ASR | Lee 외 | IEEE SPL 2026 | Common Voice 70+, VOTE400 | LLM 맥락 재작성 + 고령자 TTS 증강 | [요약](papers/2026-Elderly-Contextual-TTS-Augmentation.md) |
+| Decoding while Adapting | Deng, Xie, Liu 외 | Interspeech 2026 | DementiaBank Pitt, JCCOCC MoCA | 제로샷 온라인 화자 적응 | [요약](papers/2026-Decoding-While-Adapting-Elderly-ASR.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -270,3 +275,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-18](daily/2026-12-18.md)
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-20](daily/2026-12-20.md)
+- [2026-12-21](daily/2026-12-21.md)
