@@ -12,14 +12,14 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | 이름 | 언어 | 규모 | 녹음 환경/특징 | Physical AI 활용 포인트 | 라이선스·연구 이용 | 접근 방식 | 주요 사용 논문/학회 | 링크 |
 |---|---|---|---|---|---|---|---|---|
 | CHiME-6 | 영어 | 20 세션 (학습/검증/평가 약 34/2/5시간) | 가정 저녁 식사, Kinect 6대 | 가정 내 다화자 원거리 | 비상업 연구 라이선스(CC BY-SA 여부 미확인) | 신청 | CHiME-6 Challenge (arXiv) | [상세](datasets/CHiME-6.md) |
-| LibriCSS | 영어 | 미확인 | LibriSpeech 재녹음, 겹침 비율 다양 | 연속 음성 분리 | 미확인 | 공개 (GitHub) | ICASSP 2020 | [상세](datasets/LibriCSS.md) |
-| Speech Commands | 영어 | 미확인 (35 클래스, 2차 자료) | 1초 단어, 크라우드소싱 | 엣지 KWS | CC BY 4.0 | 공개 | Warden 2018 (arXiv) | [상세](datasets/Speech-Commands.md) |
-| VOiCES | 영어 | 미확인 | 실제 방 재생·재녹음, 잡음 동시 재생 | 원거리·잡음·잔향 | CC BY 4.0 | 공개 | VOiCES Challenge 2019 (Interspeech) | [상세](datasets/VOiCES.md) |
-| REVERB | 영어 | 미확인 | 시뮬레이션+실녹음(MC-WSJ-AV) | 잔향 강건 ASR | LDC 챌린지 라이선스(일반 조건 미확인) | LDC | EURASIP JASP 2016 | [상세](datasets/REVERB.md) |
+| LibriCSS | 영어 | 약 10시간, 10세션 | LibriSpeech 재녹음, 겹침 비율 다양 | 연속 음성 분리 | 저장소 MIT(소프트웨어), 데이터 라이선스 미확인 | 공개 (GitHub) | ICASSP 2020 | [상세](datasets/LibriCSS.md) |
+| Speech Commands | 영어 | v2 105,829발화·35단어·2,618명 | 1초 단어, 크라우드소싱 | 엣지 KWS | CC BY 4.0 | 공개 | Warden 2018 (arXiv) | [상세](datasets/Speech-Commands.md) |
+| VOiCES | 영어 | 원본 약 15시간·300명, 마이크당 약 120시간 | 실제 방 재생·재녹음, 잡음 동시 재생 | 원거리·잡음·잔향 | CC BY 4.0 | 공개 | VOiCES Challenge 2019 (Interspeech) | [상세](datasets/VOiCES.md) |
+| REVERB | 영어 | 학습 7,861·개발 1,663·평가 2,548발화 | 시뮬레이션+실녹음(MC-WSJ-AV) | 잔향 강건 ASR | LDC 챌린지 라이선스(일반 조건 미확인) | LDC | EURASIP JASP 2016 | [상세](datasets/REVERB.md) |
 | DiPCo | 영어 | 10 세션(15~45분) | 식탁 대화, 7마이크 어레이 5대 | 스마트 스피커·가정 로봇 | CDLA-Permissive(미러 기준, 미확인) | 공개 (Zenodo) | arXiv 2019 | [상세](datasets/DiPCo.md) |
 | DIRHA-English | 영어 | LDC2018S01 약 85시간 | 다실 아파트, 다수 마이크 | 홈 음성 상호작용 | LDC 조건 미확인 | LDC | ASRU 2015 | [상세](datasets/DIRHA-English.md) |
 | AMI | 영어 | 약 100시간 | 회의, 근접+원거리 마이크 | 다화자 회의·diarization | CC BY 4.0 | 공개 | Carletta et al. 2005 | [상세](datasets/AMI.md) |
-| MChRSR | 영어 | 미확인 | PR2 이동 중 다채널 녹음 | 로봇 ego-noise ASR | 미확인 | 미확인 | 2017 | [상세](datasets/MChRSR.md) |
+| MChRSR | 영어 | 12시간 | PR2 이동 중 다채널 녹음 | 로봇 ego-noise ASR | 미확인 | 미확인 | 2017 | [상세](datasets/MChRSR.md) |
 | CHiME-3/4 | 영어 | 학습 약 20시간(실 1,600+시뮬 7,138 문장), dev/test 각 1,640/1,320 문장 | 태블릿 6채널, 버스·카페·거리·보행구역 (CHiME-4는 6/2/1채널 트랙) | 모바일 다채널 잡음 ASR | 미확인(WSJ0 기반) | 미확인 | ASRU 2015, CSL 2017 | [상세](datasets/CHiME-3-4.md) |
 | VoiceBank+DEMAND | 영어 | 학습 11,572 발화/28 화자(2차 자료) | VCTK+DEMAND 잡음 병렬 48kHz | 음성 향상 전처리 | 구 레코드 CC BY 4.0, 현행 미확인 | 공개 (Edinburgh) | 미확인 | [상세](datasets/VoiceBank-DEMAND.md) |
 | DEMAND | 비음성(잡음) | 미확인 (16채널, 6개 환경 범주) | 16마이크 어레이 실환경 잡음 | 잡음 강건 ASR·음성 향상 잡음원 | CC BY-SA 3.0 (Zenodo 원본) | 공개 (Zenodo) | Thiemann 외 2013 | [상세](datasets/DEMAND.md) |
@@ -92,7 +92,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | ADReSSo 2021 | 영어 (고령자) | 진단 학습 166·테스트 71명 (2차 자료), 진행 과제 규모 미확인 | 오디오만 제공(전사 없음), 그림 묘사·유창성 과제 | ASR→인지 판단 연쇄 평가(돌봄 로봇 구조와 동일) | DementiaBank 회원 전용, 연구 목적 (상업 미확인) | 신청 (TalkBank) | Interspeech 2021 (arXiv 2104.09356) | [상세](datasets/ADReSSo-2021.md) |
 | DementiaBank VAS | 영어 (65세 이상 고령자, 정상·MCI·치매) | 40명·명령 1,685개(Liang 2022), 후속 연구 83~90명 — 배포판 규모 미확인 | Amazon Alexa 음성 명령(낭독·생성), 인지 평가 동반 | 돌봄 로봇·스마트 스피커 명령 인식의 고령자·인지장애 조건 | DementiaBank "protected" 오디오, 연구 목적 (추가 승인·상업 조건 미확인) | 신청 (TalkBank) | CSL 2022, ICASSP 2023, CHI 2026 | [상세](datasets/DementiaBank-VAS.md) |
 | VOTE400 (비영어 보조) | 한국어 (고령자) | 약 400시간 (대화 300·낭독 100), 화자 수 미확인 | 돌봄 로봇용 고령자 대화·낭독, 연령 기준 65/75세 이상 보고 엇갈림 | 돌봄 로봇 고령자 ASR 미세조정 | 비상업 연구 공개(논문 기준, 라이선스 명칭·현 배포 상태 미확인) | 공개 페이지 안내(절차 미확인) | arXiv 2021 / IROS 게재본 | [상세](datasets/VOTE400.md) |
-| SeniorTalk (비영어 보조) | 중국어 (75세 이상 초고령자) | 약 55.53시간, 대화 101건·202명 | 자연 대화, 성별·지역·연령 균형, 화자·전사·타임스탬프 주석 | 돌봄 로봇 초고령 사용자 ASR·화자 분리 | CC BY-NC-SA 4.0 (HF 미러 기준, 원본 미확인) | 공개 (Hugging Face) | NeurIPS 2025 D&B (arXiv 2503.16578) | [상세](datasets/SeniorTalk.md) |
+| SeniorTalk (비영어 보조) | 중국어 (75세 이상 초고령자) | 약 55.53시간, 대화 101건·202명 | 자연 대화, 성별·지역·연령 균형, 화자·전사·타임스탬프 주석 | 돌봄 로봇 초고령 사용자 ASR·화자 분리 | CC BY-NC-SA 4.0 (공식 README) | 신청 (이메일 → Hugging Face) | NeurIPS 2025 D&B (arXiv 2503.16578) | [상세](datasets/SeniorTalk.md) |
+| UnclearInstruct | 영어(추정) | 520개 자극 (2차 자료) | VirtualHome 영상 + 사람 음성 지시 + 잡음 | 불명확한 음성 지시의 의도 복원 | 미확인 | 미확인 | arXiv 2024 (2409.10849) | [상세](datasets/UnclearInstruct.md) |
+| WildASR | 4개 언어 (목록 미확인) | 미확인 | 실제 음성, 환경·화자·언어 3축 진단 | 배치 전 ASR 강건성·환각 점검 | 미확인 | 미확인 | arXiv 2026 (2603.25727) | [상세](datasets/WildASR.md) |
+| HI-MIA (비영어 중심 보조) | 중국어·영어 호출어 | 340명 (공개판 화자 수 출처별 상이) | 근접 + 16채널 원형 어레이 1/3/5 m | 원거리 호출어·화자 확인 | Apache 2.0 | 공개 (OpenSLR 85) | ICASSP 2020 | [상세](datasets/HI-MIA.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -105,7 +108,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | DiPCo – Dinner Party Corpus | Amazon | arXiv 2019 | DiPCo | 원거리 대화 코퍼스 | [요약](papers/2019-DiPCo.md) |
 | The DIRHA-English corpus | Ravanelli 외 | ASRU 2015 | DIRHA-English | 가정 원거리 인식 | [요약](papers/2015-DIRHA-English.md) |
 | Single-Channel Robot Ego-Speech Filtering | Li, Hindriks, Kunneman | arXiv 2024 | 자체(Pepper) | 로봇 자기 발화 제거 | [요약](papers/2024-Pepper-Ego-Speech-Filtering.md) |
-| MChRSR | 미확인 | 2017 | MChRSR | 로봇 이동 잡음 ASR | [요약](papers/2017-MChRSR.md) |
+| MChRSR | Novoa 외, Becerra Yoma | arXiv 2017 (1801.00061) | MChRSR | 로봇 이동 잡음 ASR | [요약](papers/2017-MChRSR.md) |
 | The third CHiME Challenge | Barker 외 | ASRU 2015 | CHiME-3/4 | 태블릿 다채널 잡음 ASR 챌린지 | [요약](papers/2015-CHiME-3-Challenge.md) |
 | An analysis of environment, microphone and data simulation mismatches in robust speech recognition | Vincent, Watanabe 외 | CSL 2017 | CHiME-3/4 | 불일치가 강건 ASR에 미치는 영향 분석 | [요약](papers/2017-CHiME-4-Mismatch-Analysis.md) |
 | DEMAND database | Thiemann, Ito, Vincent | ICA 2013 | DEMAND | 다양한 환경 다채널 잡음 DB | [요약](papers/2013-DEMAND.md) |
@@ -204,7 +207,6 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | ChildVox | Feng 외 | arXiv 2026 (2605.29257) | 아동 데이터셋 17개 | 출생~학령기 아동 음향 벤치마크, SSL·Whisper·LALM 비교 | [요약](papers/2026-ChildVox.md) |
 | Conformer Based Elderly Speech Recognition System for Alzheimer's Disease Detection | Wang 외 (CUHK) | Interspeech 2022 (arXiv 2206.13232) | DementiaBank Pitt | NAS·LHUC·2-pass 재점수화, WER 13.6%p 감소, AD 검출 91.7% | [요약](papers/2022-Conformer-Elderly-ASR-AD-Detection.md) |
 | Self-supervised ASR Models and Features For Dysarthric and Elderly Speech Recognition | Hu, Liu 외 (CUHK) | arXiv 2024 (2407.13782, 게재지 미확인) | UASpeech, TORGO, DementiaBank Pitt, JCCOCC MoCA | SSL 특징 + 하이브리드 결합, 4과제 WER/CER 10~31% 상대 감소 | [요약](papers/2024-SSL-Dysarthric-Elderly-ASR.md) |
-| Elderly-Contextual Data Augmentation via Speech Synthesis for Elderly ASR | Lee 외 | IEEE SPL 2026 (arXiv 2604.24770) | 영어·한국어 70세 이상 고령자 음성 | LLM 패러프레이즈 + 고령자 참조 TTS, Whisper WER 최대 58.2% 감소 | [요약](papers/2026-Elderly-Contextual-Data-Augmentation.md) |
 | Alzheimer's Dementia Recognition through Spontaneous Speech: The ADReSS Challenge | Luz, Haider 외 | Interspeech 2020 (arXiv 2004.06833) | ADReSS 2020 | AD 분류·MMSE 회귀 공통 벤치마크, 34팀 참가 | [요약](papers/2020-ADReSS-Challenge.md) |
 | Detecting cognitive decline using speech only: The ADReSSo Challenge | Luz, Haider 외 | Interspeech 2021 (arXiv 2104.09356) | ADReSSo 2021 | 오디오만 사용 3과제, 기준선 AD 78.87%·MMSE RMSE 5.28 | [요약](papers/2021-ADReSSo-Challenge.md) |
 | Exploring Self-supervised Pre-trained ASR Models For Dysarthric and Elderly Speech Recognition | Hu, Liu, Meng 외 (CUHK) | ICASSP 2023 (arXiv 2302.14564) | UASpeech, DementiaBank Pitt | 도메인 적응 wav2vec2.0 + TDNN/Conformer 결합, UASpeech 22.56%·Pitt 18.17% | [요약](papers/2023-Exploring-SSL-Dysarthric-Elderly-ASR.md) |
@@ -217,10 +219,17 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Exploiting Longitudinal Speech Sessions via Voice Assistant Systems for Early Detection of Cognitive Decline | Qi, Shi 외, Liang | IEEE HealthCom 2024 (arXiv 2410.12885) | 자체 VAS 종단(35명·243세션) | 18개월 7세션, 음향 특징 인지 변화 예측 F1 73.7% | [요약](papers/2024-Longitudinal-VAS-Cognitive-Decline.md) |
 | Cog-TiPRO | Qi, Zhu 외, Liang | arXiv 2025 (2505.17137) | VAS 종단 + 가정 일상 명령(15명) | LLM 프롬프트 개선 + 시간 모델링, MCI F1 72.67%(v1) | [요약](papers/2025-Cog-TiPRO.md) |
 | VOTE400: A Speech Dataset to Study Voice Interface for Elderly-Care | Jang 외 (ETRI, MINDs Lab) | arXiv 2021 / IROS 게재본 | VOTE400 | 한국어 고령자 400시간, 미세조정 ASR이 기존 대비 우수(수치 미확인) | [요약](papers/2021-VOTE400.md) |
-| SeniorTalk | 미확인 (코드: flageval-baai) | NeurIPS 2025 D&B | SeniorTalk | 초고령자 대화 코퍼스, 4개 과제 기준선 | [요약](papers/2025-SeniorTalk.md) |
+| SeniorTalk | Chen, Wang 외, Qin | NeurIPS 2025 D&B | SeniorTalk | 초고령자 대화 코퍼스, 4개 과제 기준선 | [요약](papers/2025-SeniorTalk.md) |
 | Situated Understanding of Errors in Older Adults' Interactions with Voice Assistants | Mahmood, Wang, Huang | ACM TACCESS 2026 | 자체(가정 15명·4주) | 고령자 음성 비서 오류·복구 현장 분석 | [요약](papers/2026-Older-Adults-VA-Errors-In-Home.md) |
 | Elderly-Contextual Data Augmentation via Speech Synthesis for Elderly ASR | Lee 외 | IEEE SPL 2026 | Common Voice 70+, VOTE400 | LLM 맥락 재작성 + 고령자 TTS 증강 | [요약](papers/2026-Elderly-Contextual-TTS-Augmentation.md) |
 | Decoding while Adapting | Deng, Xie, Liu 외 | Interspeech 2026 | DementiaBank Pitt, JCCOCC MoCA | 제로샷 온라인 화자 적응 | [요약](papers/2026-Decoding-While-Adapting-Elderly-ASR.md) |
+| SIFToM | Ying, Li 외, Shu | arXiv 2024 (2409.10849) | UnclearInstruct | 마음 이론 추론으로 불명확한 음성 지시 복원, Stretch 실험 | [요약](papers/2024-SIFToM.md) |
+| Robustness over Time-Varying Channels in DNN-HMM ASR Based HRI | Novoa 외, Becerra Yoma | Interspeech 2017 | Aurora-4 PR2 재녹음 | 다위치 RIR 학습으로 WER 50% 이상 감소 | [요약](papers/2017-Time-Varying-Channels-ASR-HRI.md) |
+| DNN-HMM based ASR for HRI Scenarios | Novoa 외, Becerra Yoma | HRI 2018 | 자체(PR2) | 로봇 환경 기반 학습, 공개 API 대비 WER 26~38% 이상 감소 | [요약](papers/2018-DNN-HMM-ASR-HRI-Scenarios.md) |
+| RobustVLA (Multi-Modal Perturbations) | Guo 외 | ICLR 2026 (arXiv 2510.00037) | LIBERO, FR5 실로봇 | 17종 교란 평가·학습, 지시 잡음 포함 | [요약](papers/2025-RobustVLA-Multimodal-Perturbations.md) |
+| Back to Basics: Revisiting ASR in the Age of Voice Agents | Tay 외, Smola | arXiv 2026 (2603.25727) | WildASR | ASR 7종 요인별 진단, 환각 보고 | [요약](papers/2026-WildASR.md) |
+| HI-MIA | Qin, Bu, Li | ICASSP 2020 | HI-MIA | 원거리 호출어 화자 검증 DB | [요약](papers/2020-HI-MIA.md) |
+| MOPSA | Deng 외 | Interspeech 2025 | DementiaBank Pitt, JCCOCC MoCA | 프롬프트 전문가 혼합 실시간 화자 적응, 상대 4.21% WER 감소 | [요약](papers/2025-MOPSA.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -254,6 +263,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-11-26](daily/2026-11-26.md)
 - [2026-11-27](daily/2026-11-27.md)
 - [2026-11-28](daily/2026-11-28.md)
+- [2026-11-29](daily/2026-11-29.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-12-01](daily/2026-12-01.md)
 - [2026-12-02](daily/2026-12-02.md)
@@ -276,3 +286,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-20](daily/2026-12-20.md)
 - [2026-12-21](daily/2026-12-21.md)
+- [2026-12-22](daily/2026-12-22.md)

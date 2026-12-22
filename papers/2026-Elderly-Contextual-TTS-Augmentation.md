@@ -1,5 +1,5 @@
 # Elderly-Contextual Data Augmentation via Speech Synthesis for Elderly ASR
-- **저자**: Minsik Lee 외 7명 / IEEE Signal Processing Letters 2026 (arXiv 2604.24770, 2026-04)
+- **저자**: Minsik Lee, Seoi Hong, Chongmin Lee, Sieun Choi, Jian Kim, Jua Han, Jihie Kim / IEEE Signal Processing Letters 2026 (arXiv 2604.24770, 2026-04)
 - **문제**: 고령자 ASR용 TTS 증강에는 고령자 맥락에 맞는 텍스트가 필요하지만 그런 텍스트가 부족함
 - **방법**: LLM으로 기존 전사를 고령자 생활 맥락으로 바꿔 쓰고, 고령자 참조 화자로 TTS 합성 → 합성 쌍을 원 데이터와 섞어 Whisper를 구조 변경 없이 미세조정. 증강 비율·모델 크기·참조 화자 구성 분석 포함
 - **데이터셋/벤치마크**: 영어 Common Voice 18.0의 70세 이상 화자 부분집합(WER), 한국어 [VOTE400](../datasets/VOTE400.md) 10만 발화(CER)

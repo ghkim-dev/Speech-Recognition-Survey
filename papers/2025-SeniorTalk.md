@@ -1,5 +1,5 @@
 # SeniorTalk: A Chinese Conversation Dataset with Rich Annotations for Super-Aged Seniors
-- **저자**: 미확인 (코드·데이터가 BAAI FlagEval 저장소에 공개) / NeurIPS 2025 Datasets and Benchmarks Track (arXiv 2503.16578, v1 2025-03, v2 2025-11)
+- **저자**: Yang Chen, Hui Wang, Shiyao Wang, Junyang Chen, Jiabei He, Jiaming Zhou, Xi Yang, Yequan Wang, Yonghua Lin, Yong Qin / NeurIPS 2025 Datasets and Benchmarks Track (arXiv 2503.16578, v1 2025-03, v2 2025-11)
 - **문제**: 75세 이상 초고령자 음성 데이터가 부족해 기존 ASR·화자 처리 모델이 이 집단에서 성능이 크게 떨어짐
 - **방법**: 16개 성에서 모집한 202명의 자연 대화 101건(55.53시간)을 수집하고 화자 정보·전사·타임스탬프 등을 상세 주석. 성별·지역·연령 균형 설계
 - **데이터셋/벤치마크**: SeniorTalk — 화자 검증, 화자 분리, ASR, 음성 편집 4개 과제 기준선 제공. ASR은 Paraformer(WeNet)·Whisper 여러 크기를 미세조정해 CER로 평가
