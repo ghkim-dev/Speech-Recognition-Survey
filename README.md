@@ -24,7 +24,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | VoiceBank+DEMAND | 영어 | 학습 11,572 발화/28 화자(2차 자료) | VCTK+DEMAND 잡음 병렬 48kHz | 음성 향상 전처리 | 구 레코드 CC BY 4.0, 현행 미확인 | 공개 (Edinburgh) | 미확인 | [상세](datasets/VoiceBank-DEMAND.md) |
 | DEMAND | 비음성(잡음) | 미확인 (16채널, 6개 환경 범주) | 16마이크 어레이 실환경 잡음 | 잡음 강건 ASR·음성 향상 잡음원 | CC BY-SA 3.0 (Zenodo 원본) | 공개 (Zenodo) | Thiemann 외 2013 | [상세](datasets/DEMAND.md) |
 | OmniAction | 영어(합성 음성, 미확인) | 141,162 에피소드, 스킬 112·객체 748, 화자 5k+ | Open-X 과제를 맥락형 음성 지시로 재작성·합성, 지시 유형 6개 | 음성-VLA | CC BY-NC 4.0(HF, 2차 확인) | 공개 (HF) | RoboOmni (ICLR 2026) | [상세](datasets/OmniAction.md) |
-| MIVIA Speech Command | 미확인 | 미확인 | 로봇 마이크+산업 잡음 증강 | 로봇 음성 명령 | 미확인 | 공개 (Zenodo) | 미확인 | [상세](datasets/MIVIA-Speech-Command.md) |
+| MIVIA Speech Command / MISC | 영어·이탈리아어 | MISC: 31개 명령, 실녹음 9,342+공장 1,984+합성 5,084+거부 32,265개 | 로봇·작업대 마이크, 실제 생산 라인 | 협동 로봇 명령 인식·오작동 거부 | FELICE판 CC BY 4.0(2차 확인), MISC 미확인 | 공개 (Zenodo) | PRL 2023, Computer Communications 2024, Scientific Reports 2025 | [상세](datasets/MIVIA-Speech-Command.md) |
 | VoCub | 영어 | 103 명령/29화자 | iCub 명령 | 휴머노이드 명령 인식 | 미확인 | 공개 | 미확인 | [상세](datasets/VoCub.md) |
 | SLURP | 영어 | 실녹음 약 72K + 합성 약 69K 발화, 18 시나리오 | 홈 로봇 비서 명령, 177 화자 | 홈 로봇 음성 명령 SLU | 텍스트 CC BY 4.0 / 오디오 CC BY-NC 4.0 | 공개 (GitHub+Zenodo) | EMNLP 2020 | [상세](datasets/SLURP.md) |
 | Fluent Speech Commands | 영어 | 30,043 발화/97 화자, 약 19시간 | 스마트홈 제어 명령, 16kHz 근접 | 엣지 E2E 의도 인식 | 학술 연구 전용(미확인) | 신청 | Interspeech 2019 | [상세](datasets/Fluent-Speech-Commands.md) |
@@ -94,8 +94,11 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | VOTE400 (비영어 보조) | 한국어 (고령자) | 약 400시간 (대화 300·낭독 100), 화자 수 미확인 | 돌봄 로봇용 고령자 대화·낭독, 연령 기준 65/75세 이상 보고 엇갈림 | 돌봄 로봇 고령자 ASR 미세조정 | 비상업 연구 공개(논문 기준, 라이선스 명칭·현 배포 상태 미확인) | 공개 페이지 안내(절차 미확인) | arXiv 2021 / IROS 게재본 | [상세](datasets/VOTE400.md) |
 | SeniorTalk (비영어 보조) | 중국어 (75세 이상 초고령자) | 약 55.53시간, 대화 101건·202명 | 자연 대화, 성별·지역·연령 균형, 화자·전사·타임스탬프 주석 | 돌봄 로봇 초고령 사용자 ASR·화자 분리 | CC BY-NC-SA 4.0 (공식 README) | 신청 (이메일 → Hugging Face) | NeurIPS 2025 D&B (arXiv 2503.16578) | [상세](datasets/SeniorTalk.md) |
 | UnclearInstruct | 영어(추정) | 520개 자극 (2차 자료) | VirtualHome 영상 + 사람 음성 지시 + 잡음 | 불명확한 음성 지시의 의도 복원 | 미확인 | 미확인 | arXiv 2024 (2409.10849) | [상세](datasets/UnclearInstruct.md) |
-| WildASR | 4개 언어 (목록 미확인) | 미확인 | 실제 음성, 환경·화자·언어 3축 진단 | 배치 전 ASR 강건성·환각 점검 | 미확인 | 미확인 | arXiv 2026 (2603.25727) | [상세](datasets/WildASR.md) |
+| WildASR | 영·중·일·한 | 미확인 | 실제 음성, 환경·화자·언어 3축 진단 | 배치 전 ASR 강건성·환각 점검 | Apache 2.0(원천별 조건 확인 필요) | 공개 (Hugging Face) | arXiv 2026 (2603.25727) | [상세](datasets/WildASR.md) |
 | HI-MIA (비영어 중심 보조) | 중국어·영어 호출어 | 340명 (공개판 화자 수 출처별 상이) | 근접 + 16채널 원형 어레이 1/3/5 m | 원거리 호출어·화자 확인 | Apache 2.0 | 공개 (OpenSLR 85) | ICASSP 2020 | [상세](datasets/HI-MIA.md) |
+| HRI 잡음 음성 (Noisy LibriSpeech) | 영어 | 100시간, 약 4.1 GB | LibriSpeech + 사무실·교통·군중 잡음 합성 | 로봇 ASR 앞단 음성 강화 학습 | 연구 자유 이용(라이선스명 미확인) | 공개 (Zenodo) | HRI 2025 | [상세](datasets/Noisy-LibriSpeech-HRI.md) |
+| HARD-HAT (음성 부분집합) | 미확인 | 재생 3명×명령 5개 + 실발화 | 건설 로봇, 야외 소음, 거리별 | 음성 명령→ASR→NLU 실패 분석 | 미확인 | 미확인 | Frontiers Robotics and AI 2026 | [상세](datasets/HARD-HAT-Construction-Robot.md) |
+| MSC (비영어 보조) | 카자흐어·타타르어·러시아어 | 8,795발화·35단어 | 1초 단어, Telegram 봇 | 다국어 로봇 이동 명령 KWS | 저장소 MIT, 데이터 표기 미확인 | 공개 | ICCAR 2025 | [상세](datasets/MSC-Kazakh-Tatar-Russian.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -230,6 +233,15 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Back to Basics: Revisiting ASR in the Age of Voice Agents | Tay 외, Smola | arXiv 2026 (2603.25727) | WildASR | ASR 7종 요인별 진단, 환각 보고 | [요약](papers/2026-WildASR.md) |
 | HI-MIA | Qin, Bu, Li | ICASSP 2020 | HI-MIA | 원거리 호출어 화자 검증 DB | [요약](papers/2020-HI-MIA.md) |
 | MOPSA | Deng 외 | Interspeech 2025 | DementiaBank Pitt, JCCOCC MoCA | 프롬프트 전문가 혼합 실시간 화자 적응, 상대 4.21% WER 감소 | [요약](papers/2025-MOPSA.md) |
+| Spoken Command of Large Mobile Robots in Outdoor Environments | Chuangsuwanich, Cyphers, Glass, Teller | IEEE SLT 2010 | 자체 | 무인 지게차 상시 청취·원거리 명령 인식 | [요약](papers/2010-Spoken-Command-Large-Mobile-Robots.md) |
+| Seq2Seq With Noise Injection | Tada, Hagiwara, Tanaka, Taniguchi | Frontiers Robotics and AI 2020 | GPSR 명령 | 음소열 잡음 주입으로 ASR 오류에 강한 명령 해석 | [요약](papers/2020-Seq2Seq-Noise-Injection-Robot-Commands.md) |
+| A Multi-Task Network for Speaker and Command Recognition | Bini, Percannella, Saggese, Vento | Pattern Recognition Letters 2023 | MIVIA-ISC | 화자+명령 통합망, 크기 47%·시간 48% 감소 | [요약](papers/2023-Multi-Task-Speaker-Command-Industrial.md) |
+| Robust Speech Command Recognition in Challenging Industrial Environments | Bini, Carletti, Saggese, Vento | Computer Communications 2024 | MISC, MiPISC | 1.81 MB, Xavier NX 약 41 ms, 정확도 90% 초과 | [요약](papers/2024-Robust-SCR-Industrial.md) |
+| Context-Aware Data Augmentation for SCR | De Simone, Greco, Rosa, Saggese, Vento | Scientific Reports 2025 | MIVIA Speech Command | 거리·산업 잡음·합성 음성 증강, 비명령 거부 | [요약](papers/2025-Context-Aware-Augmentation-Industrial-SCR.md) |
+| Speaking with Robots in Noisy Environments | Ojha, Gervits, Espy-Wilson | HRI 2025 | HRI 잡음 음성 | StoRM·DeepFilterNet 3 + Whisper, 데이터 공개 | [요약](papers/2025-Speaking-with-Robots-Noisy-Environments.md) |
+| Noise-Robust Speech Transcription with Quantized LM Correction | Murgia 외 | ICINCO 2025 | 자체 | Whisper Tiny + Gemma 교정, 산업 소음 | [요약](papers/2025-Noise-Robust-Transcription-SLM-Correction.md) |
+| Multilingual SCR for Voice Controlled Robots | Kuzdeuov, Varol | ICCAR 2025 | MSC, Speech Commands | 다국어 Keyword-MLP, Jetson Orin NX 약 0.008초 | [요약](papers/2025-Multilingual-SCR-Robots-ISSAI.md) |
+| Multimodal Dataset for Heavy-Duty Construction Robots | Pizzino, Singamaneni, Couceiro, Alami | Frontiers Robotics and AI 2026 | HARD-HAT | 거리 증가 시 음성 명령 인식률 급락 | [요약](papers/2026-HARD-HAT-Construction-Robot-Dataset.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -287,3 +299,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-20](daily/2026-12-20.md)
 - [2026-12-21](daily/2026-12-21.md)
 - [2026-12-22](daily/2026-12-22.md)
+- [2026-12-23](daily/2026-12-23.md)
