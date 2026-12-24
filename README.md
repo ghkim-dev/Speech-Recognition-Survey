@@ -97,8 +97,11 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | WildASR | 영·중·일·한 | 미확인 | 실제 음성, 환경·화자·언어 3축 진단 | 배치 전 ASR 강건성·환각 점검 | Apache 2.0(원천별 조건 확인 필요) | 공개 (Hugging Face) | arXiv 2026 (2603.25727) | [상세](datasets/WildASR.md) |
 | HI-MIA (비영어 중심 보조) | 중국어·영어 호출어 | 340명 (공개판 화자 수 출처별 상이) | 근접 + 16채널 원형 어레이 1/3/5 m | 원거리 호출어·화자 확인 | Apache 2.0 | 공개 (OpenSLR 85) | ICASSP 2020 | [상세](datasets/HI-MIA.md) |
 | HRI 잡음 음성 (Noisy LibriSpeech) | 영어 | 100시간, 약 4.1 GB | LibriSpeech + 사무실·교통·군중 잡음 합성 | 로봇 ASR 앞단 음성 강화 학습 | 연구 자유 이용(라이선스명 미확인) | 공개 (Zenodo) | HRI 2025 | [상세](datasets/Noisy-LibriSpeech-HRI.md) |
-| HARD-HAT (음성 부분집합) | 미확인 | 재생 3명×명령 5개 + 실발화 | 건설 로봇, 야외 소음, 거리별 | 음성 명령→ASR→NLU 실패 분석 | 미확인 | 미확인 | Frontiers Robotics and AI 2026 | [상세](datasets/HARD-HAT-Construction-Robot.md) |
+| HARD-HAT (음성 부분집합) | 미확인 | 재생 3명×명령 5개 + 실발화 (NLU.zip 24.1 MB) | 건설 로봇, 야외 소음, 거리별 | 음성 명령→ASR→NLU 실패 분석 | 미확인 | 공개 (Zenodo) | Frontiers Robotics and AI 2026 | [상세](datasets/HARD-HAT-Construction-Robot.md) |
 | MSC (비영어 보조) | 카자흐어·타타르어·러시아어 | 8,795발화·35단어 | 1초 단어, Telegram 봇 | 다국어 로봇 이동 명령 KWS | 저장소 MIT, 데이터 표기 미확인 | 공개 | ICCAR 2025 | [상세](datasets/MSC-Kazakh-Tatar-Russian.md) |
+| Vernissage | 미확인 | 13세션 (NAO + 2명) | 미술 안내 다자 대화, 근접 마이크·모션 캡처, 수신자 주석 | 로봇 시점 수신자 판별 | 미확인 | 공개 안내(현재 접속 미확인) | HRI 2013, IJCNN 2023 | [상세](datasets/Vernissage.md) |
+| Intelligent Wakeup | 영어 | 시나리오 1,001개 (시험 6.72시간) | 전부 합성, 다화자 대화 | 호출어 없는 기기 지향 발화 검출 | CC BY-NC 4.0 | 공개 (Hugging Face) | arXiv 2026 (2609.27037) | [상세](datasets/Intelligent-Wakeup.md) |
+| VACC (비영어 보조) | 독일어 | 27명 | Echo Dot 대화 + 사람 간 대화 | 기기·사람 대상 말투 차이 | 미확인 | 미확인(문의) | SIGDIAL 2019 | [상세](datasets/VACC.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -242,6 +245,14 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Noise-Robust Speech Transcription with Quantized LM Correction | Murgia 외 | ICINCO 2025 | 자체 | Whisper Tiny + Gemma 교정, 산업 소음 | [요약](papers/2025-Noise-Robust-Transcription-SLM-Correction.md) |
 | Multilingual SCR for Voice Controlled Robots | Kuzdeuov, Varol | ICCAR 2025 | MSC, Speech Commands | 다국어 Keyword-MLP, Jetson Orin NX 약 0.008초 | [요약](papers/2025-Multilingual-SCR-Robots-ISSAI.md) |
 | Multimodal Dataset for Heavy-Duty Construction Robots | Pizzino, Singamaneni, Couceiro, Alami | Frontiers Robotics and AI 2026 | HARD-HAT | 거리 증가 시 음성 명령 인식률 급락 | [요약](papers/2026-HARD-HAT-Construction-Robot-Dataset.md) |
+| Learning When to Listen | Shriberg, Stolcke, Hakkani-Tür, Heck | Interspeech 2012 | 미확인 | 어휘+운율 결합 EER 11.1% | [요약](papers/2012-Learning-When-to-Listen.md) |
+| Device-directed Utterance Detection | Mallidi 외 | Interspeech 2018 | 자체 | 음향+ASR 디코더 특징 결합 EER 5.2% | [요약](papers/2018-Device-Directed-Utterance-Detection.md) |
+| Modality Dropout for Multimodal DDSD | Apple | arXiv 2023 (2310.15261) | 자체 | 운율 융합, 입력 누락에 강건 | [요약](papers/2023-Modality-Dropout-DDSD.md) |
+| Multimodal DDSD with LLMs | Wagner 외 | arXiv 2024 (2403.14438) | 자체 | 음향+ASR 결과를 LLM에 결합 | [요약](papers/2024-Multimodal-DDSD-LLM.md) |
+| To Whom are You Talking? | Mazzola 외 | IJCNN 2023 | Vernissage | 얼굴·자세로 수신자 추정, iCub 배치 | [요약](papers/2023-Addressee-Estimation-Social-Robots.md) |
+| Selective Attention System (SAS) | Kim 외 | arXiv 2026 (2604.08412) | 자체(비공개) | 대화 이력 기반 온디바이스 판별(자체 평가) | [요약](papers/2026-SAS-Device-Addressed-Speech.md) |
+| Intelligent Voice Assistant Wakeup | TCL Research Europe | arXiv 2026 (2609.27037) | Intelligent Wakeup | 합성 대화로 맥락 활성화 학습 | [요약](papers/2026-Intelligent-Wakeup-Synthetic-Conversations.md) |
+| Voice-Commandable Robotic Forklift | Teller 외 | ICRA 2010 (확장 JFR 2015) | 자체 | 음성+펜 제스처 작업 지시 | [요약](papers/2010-Voice-Commandable-Robotic-Forklift.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -300,3 +311,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-21](daily/2026-12-21.md)
 - [2026-12-22](daily/2026-12-22.md)
 - [2026-12-23](daily/2026-12-23.md)
+- [2026-12-24](daily/2026-12-24.md)
