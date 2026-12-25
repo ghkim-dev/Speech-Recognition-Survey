@@ -102,6 +102,10 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Vernissage | 미확인 | 13세션 (NAO + 2명) | 미술 안내 다자 대화, 근접 마이크·모션 캡처, 수신자 주석 | 로봇 시점 수신자 판별 | 미확인 | 공개 안내(현재 접속 미확인) | HRI 2013, IJCNN 2023 | [상세](datasets/Vernissage.md) |
 | Intelligent Wakeup | 영어 | 시나리오 1,001개 (시험 6.72시간) | 전부 합성, 다화자 대화 | 호출어 없는 기기 지향 발화 검출 | CC BY-NC 4.0 | 공개 (Hugging Face) | arXiv 2026 (2609.27037) | [상세](datasets/Intelligent-Wakeup.md) |
 | VACC (비영어 보조) | 독일어 | 27명 | Echo Dot 대화 + 사람 간 대화 | 기기·사람 대상 말투 차이 | 미확인 | 미확인(문의) | SIGDIAL 2019 | [상세](datasets/VACC.md) |
+| TurnBench | 영어 | 평가 30시간·154대화(dev 약 7.3시간), 학습 104시간 | 2인 대화 채널 분리, 3중 주석 | 발화 종료·끼어들기 검출 평가 | CC BY-NC 4.0+추가 제한(표기 불일치, 원문 확인 필요) | 조건 동의 (HF) | arXiv 2026 | [상세](datasets/TurnBench.md) |
+| OpenETD | 영어 추정(미확인) | 300시간 이상·12만 샘플 이상 | 합성+웹 수집 실음성 | 온디바이스 발화 종료 검출 | 미확인 | 미확인 | ACL 2026 | [상세](datasets/OpenETD.md) |
+| SID-Bench | 영어·중국어 | 1K~10K개(정확한 수 미확인) | 실제 대화 끼어들기·맞장구, 무음·잡음 부정 예 | 로봇 발화 중 끼어들기 판별 | 미확인 | 공개 (HF, GitHub) | arXiv 2026 | [상세](datasets/SID-Bench.md) |
+| otoSpeech | 영어 | 원본 280시간, 정제 141시간 | 자발적 2인 전이중 대화 | 차례 교환 모델 사전학습 | CC BY 4.0(2차 확인) | 공개 (HF) | TurnBench | [상세](datasets/otoSpeech.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -253,6 +257,15 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Selective Attention System (SAS) | Kim 외 | arXiv 2026 (2604.08412) | 자체(비공개) | 대화 이력 기반 온디바이스 판별(자체 평가) | [요약](papers/2026-SAS-Device-Addressed-Speech.md) |
 | Intelligent Voice Assistant Wakeup | TCL Research Europe | arXiv 2026 (2609.27037) | Intelligent Wakeup | 합성 대화로 맥락 활성화 학습 | [요약](papers/2026-Intelligent-Wakeup-Synthetic-Conversations.md) |
 | Voice-Commandable Robotic Forklift | Teller 외 | ICRA 2010 (확장 JFR 2015) | 자체 | 음성+펜 제스처 작업 지시 | [요약](papers/2010-Voice-Commandable-Robotic-Forklift.md) |
+| TurnBench | Jiang, Sanabria 외 | arXiv 2026 (2608.25218) | TurnBench, otoSpeech | 차례 교환 14개 시스템 표준 비교 | [요약](papers/2026-TurnBench.md) |
+| Speculative End-Turn Detector | Ok, Yoo, Lee | ACL 2026 | OpenETD | 엣지-서버 협력 발화 종료 검출 | [요약](papers/2026-SpeculativeETD.md) |
+| Semantic-Aware Interruption Detection | 미확인 | arXiv 2026 (2603.24144) | SID-Bench | 의미 기반 끼어들기 검출과 APT 지표 | [요약](papers/2026-SID-Bench-Interruption-Detection.md) |
+| Noise-Robust Turn-Taking for Dialogue Robots | Inoue 외 | IROS 2025 | 자체 | 쇼핑몰 로봇 잡음 강건 VAP 현장 실험 | [요약](papers/2025-Noise-Robust-VAP-Dialogue-Robots.md) |
+| General Turn-taking Models for HRI | Skantze, Irfan | HRI 2025 | 자체(Furhat, 39명) | TurnGPT+VAP 로봇 적용 | [요약](papers/2025-General-Turn-Taking-Models-HRI.md) |
+| Interruption Handling for Conversational Robots | Cao 외 | RSS 2025 | 자체(21명) | 끼어들기 의도별 LLM 대응 | [요약](papers/2025-Interruption-Handling-Conversational-Robots.md) |
+| Gated Multimodal Fusion for Turn-taking | Yang 외 | ICASSP 2022 | 자체(전화 IVR) | 발화 종료·끼어들기 음성-텍스트 융합 | [요약](papers/2022-Gated-Multimodal-Fusion-Turn-Taking.md) |
+| ICA-based Barge-in-able Robot Audition | Takeda 외 | ICASSP 2009 | 자체 | 로봇 자기 발화 에코·잔향 동시 제거 | [요약](papers/2009-ICA-Barge-in-Robot-Audition.md) |
+| Multimodal VAP for Social Robots | Cano 외 | RO-MAN 2026 | NoXi, NoXi+J, Haru EDR | 음성-영상 차례 예측 | [요약](papers/2026-Multimodal-VAP-Social-Robots.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -312,3 +325,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-22](daily/2026-12-22.md)
 - [2026-12-23](daily/2026-12-23.md)
 - [2026-12-24](daily/2026-12-24.md)
+- [2026-12-25](daily/2026-12-25.md)
