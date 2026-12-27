@@ -20,7 +20,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | DIRHA-English | 영어 | LDC2018S01 약 85시간 | 다실 아파트, 다수 마이크 | 홈 음성 상호작용 | LDC 조건 미확인 | LDC | ASRU 2015 | [상세](datasets/DIRHA-English.md) |
 | AMI | 영어 | 약 100시간 | 회의, 근접+원거리 마이크 | 다화자 회의·diarization | CC BY 4.0 | 공개 | Carletta et al. 2005 | [상세](datasets/AMI.md) |
 | MChRSR | 영어 | 12시간 | PR2 이동 중 다채널 녹음 | 로봇 ego-noise ASR | 미확인 | 미확인 | 2017 | [상세](datasets/MChRSR.md) |
-| CHiME-3/4 | 영어 | 학습 약 20시간(실 1,600+시뮬 7,138 문장), dev/test 각 1,640/1,320 문장 | 태블릿 6채널, 버스·카페·거리·보행구역 (CHiME-4는 6/2/1채널 트랙) | 모바일 다채널 잡음 ASR | 미확인(WSJ0 기반) | 미확인 | ASRU 2015, CSL 2017 | [상세](datasets/CHiME-3-4.md) |
+| CHiME-3/4 | 영어 | 학습 약 20시간(실 1,600+시뮬 7,138 문장), dev/test 각 1,640/1,320 문장 | 태블릿 6채널, 버스·카페·거리·보행구역 (CHiME-4는 6/2/1채널 트랙) | 모바일 다채널 잡음 ASR | CHiME-3는 LDC 비회원 계약, CHiME-4 미확인 | LDC2017S24 | ASRU 2015, CSL 2017 | [상세](datasets/CHiME-3-4.md) |
 | VoiceBank+DEMAND | 영어 | 학습 11,572 발화/28 화자(2차 자료) | VCTK+DEMAND 잡음 병렬 48kHz | 음성 향상 전처리 | 구 레코드 CC BY 4.0, 현행 미확인 | 공개 (Edinburgh) | 미확인 | [상세](datasets/VoiceBank-DEMAND.md) |
 | DEMAND | 비음성(잡음) | 미확인 (16채널, 6개 환경 범주) | 16마이크 어레이 실환경 잡음 | 잡음 강건 ASR·음성 향상 잡음원 | CC BY-SA 3.0 (Zenodo 원본) | 공개 (Zenodo) | Thiemann 외 2013 | [상세](datasets/DEMAND.md) |
 | OmniAction | 영어(합성 음성, 미확인) | 141,162 에피소드, 스킬 112·객체 748, 화자 5k+ | Open-X 과제를 맥락형 음성 지시로 재작성·합성, 지시 유형 6개 | 음성-VLA | CC BY-NC 4.0(HF, 2차 확인) | 공개 (HF) | RoboOmni (ICLR 2026) | [상세](datasets/OmniAction.md) |
@@ -106,6 +106,13 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | OpenETD | 영어 추정(미확인) | 300시간 이상·12만 샘플 이상 | 합성+웹 수집 실음성 | 온디바이스 발화 종료 검출 | 미확인 | 미확인 | ACL 2026 | [상세](datasets/OpenETD.md) |
 | SID-Bench | 영어·중국어 | 1K~10K개(정확한 수 미확인) | 실제 대화 끼어들기·맞장구, 무음·잡음 부정 예 | 로봇 발화 중 끼어들기 판별 | 미확인 | 공개 (HF, GitHub) | arXiv 2026 | [상세](datasets/SID-Bench.md) |
 | otoSpeech | 영어 | 원본 280시간, 정제 141시간 | 자발적 2인 전이중 대화 | 차례 교환 모델 사전학습 | CC BY 4.0(2차 확인) | 공개 (HF) | TurnBench | [상세](datasets/otoSpeech.md) |
+| RoboHEARD | 중국어 | 62.75시간 (314 세션) | 이동 로봇 탑재 6마이크·카메라 6대 | 로봇 시점 다화자 시청각 ASR, ego-noise | CC BY-NC-SA 4.0 | 챌린지 등록자(마감), 이후 공개 미확인 | ICASSP 2027 위성 챌린지 | [상세](datasets/RoboHEARD.md) |
+| HuRIC 2.1 | 영어·이탈리아어 | 영어 656문장 | 가정 내 로봇 명령 | grounded 명령 해석 | Apache 2.0 | 주석 공개, 음성은 요청 | LREC 2014 | [상세](datasets/HuRIC.md) |
+| LibriWASN | 영어 | 기기 9대, 29채널 | 비동기 분산 마이크 | 다기기 협력 인식 | 미확인 | 공개 (Zenodo) | arXiv 2023 | [상세](datasets/LibriWASN.md) |
+| AVCC | 영어 | 31시간, 29대화 | 2~3인 자유 대화, 카메라 1대·모노 | 다자 차례·다음 화자 예측 | 주석 CC BY-NC 4.0, 영상 비상업 연구용 | 신청 (HF) | MuVAP (Interspeech 2026) | [상세](datasets/AVCC.md) |
+| NoXi / NoXi+J | 영어 외 7개 + 일본어·중국어 | NoXi 25시간 이상 | 화면 매개 2인 대화, 음성·영상·Kinect | 로봇용 멀티모달 차례 예측 학습 | 미확인 | 웹 인터페이스 / 저자 요청 | ICMI 2017, ICMI 2024 | [상세](datasets/NoXi.md) |
+| TEIDAN | 일본어·영어 | 30~69세션(출처별 상이) | 3인 대면 대화, 개별+어레이 음성·영상 | 다자 대화 로봇의 차례·수신자 판별 | 미확인 | 공개 배포 미확인 | Interspeech 2025 | [상세](datasets/TEIDAN.md) |
+| RealMAN | 중국어 | 음성 83.7시간(이동 35.4) + 잡음 144.5시간 | 32채널 실녹음, 위치 주석 | 이동 화자 다채널 향상·위치 추정 | CC BY 4.0 | 공개 (HF) | NeurIPS 2024 D&B | [상세](datasets/RealMAN.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -191,7 +198,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Whisper-RIR-Mega: Paired Clean-Reverberant Benchmark | Goswami | arXiv 2026 (2603.02252) | Whisper-RIR-Mega | Whisper 5종 reverb penalty 2.31~15.50%p(v3), 판본 간 수치 불일치 | [요약](papers/2026-Whisper-RIR-Mega.md) |
 | Talking to Robots: A Practical Examination of Speech Foundation Models for HRI Applications | Pekarek Rosin, Wermter 외 | ICSR 2025 워크숍 (arXiv 2508.17753) | 공개 8종(Cleft, Pitt 등) | ASR 4종 HRI 난점별 비교, Parakeet-TDT 평균 10~50% 우위, 짧은 발화 환각 | [요약](papers/2025-Talking-to-Robots-Speech-Foundation-Models-HRI.md) |
 | Enhancing Speech Instruction Understanding and Disambiguation in Robotics via Speech Prosody | Sasu 외 | Interspeech 2025 | 로봇 중의적 음성 명령 | 운율로 goal/detail 의도 분류 95.79%, LLM 작업 계획 선택 71.96% | [요약](papers/2025-Speech-Prosody-Robot-Instruction-Disambiguation.md) |
-| NAVIR: Neuromorphic AVSR for Robust HRI on Edge Hardware | 미확인 | arXiv 2026 (2609.24391) | GRID, 자체 명령 코퍼스(비공개) | Akida 뉴로모픽 칩 AVSR, GRID 잡음 WER 14.0%/3.3%(음성 단독 22.5%/11.8%), 에너지 13배 이점(추정) | [요약](papers/2026-NAVIR.md) |
+| NAVIR: Neuromorphic AVSR for Robust HRI on Edge Hardware | Delimpasis 외 | arXiv 2026 (2609.24391) | GRID, 자체 명령 코퍼스(비공개) | Akida 뉴로모픽 칩 AVSR, GRID 잡음 WER 14.0%/3.3%(음성 단독 22.5%/11.8%), 에너지 13배 이점(추정) | [요약](papers/2026-NAVIR.md) |
 | A Dataset of Robot-Patient and Doctor-Patient Medical Dialogues for Spoken Language Processing Tasks | Cuayáhuitl, Jang (Lincoln) | arXiv 2026 (2605.26747) | MeDial-Speech | Pepper WoZ 의료 상담 음성 111시간+, LLM 정확도 71.1~74.7%·과신 경향 | [요약](papers/2026-MeDial-Speech.md) |
 | A Multimodal Data Collection Framework for Dialogue-Driven Assistive Robotics to Clarify Ambiguities | Liu, Babaiasl 외 (SLU) | arXiv 2026 (2601.16870) | WheelArm WoZ | 대화로 명령 중의성 해소하는 보조 로봇 팔 WoZ 수집 프레임워크, 조이스틱보다 선호 | [요약](papers/2026-WheelArm-WoZ-Pilot.md) |
 | VoiceStick: un corpus de parole spontanée pour le guidage vocal de drones | 미확인 | CORIA-TALN 2026 | VoiceStick | 프랑스어 드론 자발 음성 명령 코퍼스, 후속 E2E 의도 인식 82% | [요약](papers/2026-VoiceStick.md) |
@@ -266,6 +273,15 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Gated Multimodal Fusion for Turn-taking | Yang 외 | ICASSP 2022 | 자체(전화 IVR) | 발화 종료·끼어들기 음성-텍스트 융합 | [요약](papers/2022-Gated-Multimodal-Fusion-Turn-Taking.md) |
 | ICA-based Barge-in-able Robot Audition | Takeda 외 | ICASSP 2009 | 자체 | 로봇 자기 발화 에코·잔향 동시 제거 | [요약](papers/2009-ICA-Barge-in-Robot-Audition.md) |
 | Multimodal VAP for Social Robots | Cano 외 | RO-MAN 2026 | NoXi, NoXi+J, Haru EDR | 음성-영상 차례 예측 | [요약](papers/2026-Multimodal-VAP-Social-Robots.md) |
+| RoboHEARD | Xiang 외 | arXiv 2026 | RoboHEARD | 로봇 시점 다화자 ASR, 기준 tcpCER 64.40% | [요약](papers/2026-RoboHEARD.md) |
+| MuVAP | Qi, Skantze | Interspeech 2026 | AVCC, Fisher | 모노+카메라 1대 다자 차례 예측 | [요약](papers/2026-MuVAP.md) |
+| AVCC: Turn-Taking Prediction with a Human Benchmark | Qi, Skantze | arXiv 2026 (2611.13957) | AVCC | 다음 화자 예측, 사람 정답률 59.8% | [요약](papers/2026-AVCC.md) |
+| Guided Speaker Embedding Based Multiparty VAP | Ohnaka, Yoshino | arXiv 2026 (2612.03513) | 미확인 | 얼굴이 안 보일 때 음성 화자 프로필로 보완 | [요약](papers/2026-gMuVAP.md) |
+| Triadic Multi-party VAP | Elmers, Inoue 외 | Interspeech 2025 | TEIDAN | 3인 대화로 VAP 확장 | [요약](papers/2025-Triadic-VAP.md) |
+| Multimodal VAP for Social Robot Mediation | Cano 외 | arXiv 2026 (2609.28317) | 미확인 | 중재 로봇 탑재 시 출력 형식과 제약 | [요약](papers/2026-VAP-Social-Robot-Mediation.md) |
+| ELLSA-Bench | Zhang, Wang 외 | arXiv 2026 (2612.11226) | ELLSA-Bench | 전이중 사람-장면-로봇 폐루프 평가 | [요약](papers/2026-ELLSA-Bench.md) |
+| Active Listening (AL-PPO) | Qian 외 | arXiv 2026 (2612.18140) | 미확인 | 잘 들리는 위치로 움직이는 화자 추출 | [요약](papers/2026-Active-Listening-Embodied-TSE.md) |
+| RealMAN | Yang, Li 외 | NeurIPS 2024 D&B | RealMAN | 실녹음 다채널 향상·위치 추정 | [요약](papers/2024-RealMAN.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -326,3 +342,5 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-23](daily/2026-12-23.md)
 - [2026-12-24](daily/2026-12-24.md)
 - [2026-12-25](daily/2026-12-25.md)
+- [2026-12-26](daily/2026-12-26.md)
+- [2026-12-27](daily/2026-12-27.md)

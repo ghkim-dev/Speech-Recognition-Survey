@@ -1,0 +1,11 @@
+# RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction
+- **저자**: Wang Xiang, Fei Su 외 (Wuhan University, CUHK-Shenzhen, AISHELL, X Square Robot 등) / arXiv 2612.40614, 2026-12-24 제출
+- **문제**: 기존 다화자 ASR 데이터는 회의실·착용 기기 중심이라, 움직이는 로봇 시점의 자기 잡음과 위치 변화를 담지 못함
+- **방법**: 로봇 탑재 6마이크·카메라 6대로 62.75시간 수집. 오디오 전용 기준 시스템 2종 제공
+  - 오프라인: WPE + ODAS → Nemotron diarization → GSS → Qwen3-ASR-1.7B
+  - 스트리밍: 온라인 ODAS → Nemotron diarization → Paraformer-zh-streaming
+- **데이터셋**: [RoboHEARD](../datasets/RoboHEARD.md)
+- **결과**: 평가 세트 tcpCER 오프라인 64.40%, 스트리밍 82.25%. 오프라인 모델은 미세조정으로 개발 세트 67.19% → 63.36%. 스트리밍 P95 지연은 개발 세트에서 종료점 0.538초, 첫 안정 토큰 4.099초
+- **해석 주의**: 두 기준 시스템은 분리·인식 구조도 달라 격차 전체를 스트리밍 탓으로 볼 수 없음. 영상은 아직 기준 시스템에 쓰이지 않아 카메라의 기여는 미검증
+- **Physical AI 시사점**: 최신 구성 요소를 조합해도 오류율이 60%를 넘어, 로봇 시점 다화자 인식은 여전히 열린 문제. 시청각 융합과 ego-noise 처리가 유력한 연구 여지
+- **링크**: https://arxiv.org/abs/2612.40614 , https://github.com/robohead-smiip/robohead_baseline
