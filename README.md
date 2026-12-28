@@ -104,7 +104,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | VACC (비영어 보조) | 독일어 | 27명 | Echo Dot 대화 + 사람 간 대화 | 기기·사람 대상 말투 차이 | 미확인 | 미확인(문의) | SIGDIAL 2019 | [상세](datasets/VACC.md) |
 | TurnBench | 영어 | 평가 30시간·154대화(dev 약 7.3시간), 학습 104시간 | 2인 대화 채널 분리, 3중 주석 | 발화 종료·끼어들기 검출 평가 | CC BY-NC 4.0+추가 제한(표기 불일치, 원문 확인 필요) | 조건 동의 (HF) | arXiv 2026 | [상세](datasets/TurnBench.md) |
 | OpenETD | 영어 추정(미확인) | 300시간 이상·12만 샘플 이상 | 합성+웹 수집 실음성 | 온디바이스 발화 종료 검출 | 미확인 | 미확인 | ACL 2026 | [상세](datasets/OpenETD.md) |
-| SID-Bench | 영어·중국어 | 1K~10K개(정확한 수 미확인) | 실제 대화 끼어들기·맞장구, 무음·잡음 부정 예 | 로봇 발화 중 끼어들기 판별 | 미확인 | 공개 (HF, GitHub) | arXiv 2026 | [상세](datasets/SID-Bench.md) |
+| SID-Bench | 영어·중국어 | 3,700개(영 1,600·중 1,600·무음·잡음 500) | 실제 대화 끼어들기·맞장구, 무음·잡음 부정 예 | 로봇 발화 중 끼어들기 판별 | 미확인 | 공개 (HF, GitHub) | arXiv 2026 | [상세](datasets/SID-Bench.md) |
 | otoSpeech | 영어 | 원본 280시간, 정제 141시간 | 자발적 2인 전이중 대화 | 차례 교환 모델 사전학습 | CC BY 4.0(2차 확인) | 공개 (HF) | TurnBench | [상세](datasets/otoSpeech.md) |
 | RoboHEARD | 중국어 | 62.75시간 (314 세션) | 이동 로봇 탑재 6마이크·카메라 6대 | 로봇 시점 다화자 시청각 ASR, ego-noise | CC BY-NC-SA 4.0 | 챌린지 등록자(마감), 이후 공개 미확인 | ICASSP 2027 위성 챌린지 | [상세](datasets/RoboHEARD.md) |
 | HuRIC 2.1 | 영어·이탈리아어 | 영어 656문장 | 가정 내 로봇 명령 | grounded 명령 해석 | Apache 2.0 | 주석 공개, 음성은 요청 | LREC 2014 | [상세](datasets/HuRIC.md) |
@@ -113,6 +113,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | NoXi / NoXi+J | 영어 외 7개 + 일본어·중국어 | NoXi 25시간 이상 | 화면 매개 2인 대화, 음성·영상·Kinect | 로봇용 멀티모달 차례 예측 학습 | 미확인 | 웹 인터페이스 / 저자 요청 | ICMI 2017, ICMI 2024 | [상세](datasets/NoXi.md) |
 | TEIDAN | 일본어·영어 | 30~69세션(출처별 상이) | 3인 대면 대화, 개별+어레이 음성·영상 | 다자 대화 로봇의 차례·수신자 판별 | 미확인 | 공개 배포 미확인 | Interspeech 2025 | [상세](datasets/TEIDAN.md) |
 | RealMAN | 중국어 | 음성 83.7시간(이동 35.4) + 잡음 144.5시간 | 32채널 실녹음, 위치 주석 | 이동 화자 다채널 향상·위치 추정 | CC BY 4.0 | 공개 (HF) | NeurIPS 2024 D&B | [상세](datasets/RealMAN.md) |
+| AEC Challenge | 영어 추정(미확인) | 실녹음 50,000개 이상·기기 10,000종 이상, 합성 10,000예 | 재생 신호+마이크 쌍, 동시 발화·기기 이동 | 로봇이 말하는 중 끼어들기 인식용 에코 제거 | 원천별 상이, 실녹음 라이선스 미확인 (코드 MIT) | 공개 (GitHub LFS) | ICASSP 2021~2023, IEEE OJSP 2024 | [상세](datasets/AEC-Challenge.md) |
+| IHBench | 영어 추정(미확인) | 업무 영역 10개, 끼어들기 6종 | 업무 대화 중간에 끼어들기 삽입 | 중단 뒤 작업 복구 평가 | CC BY 4.0(2차 확인), 코드 Apache 2.0 | 공개 (HF) | AAAI 2027 | [상세](datasets/IHBench.md) |
+| InteractSpeech | 영어 | 150시간 | 합성+실제 대화, 끼어들기·맞장구 주석 | 끼어들기/맞장구 구분 학습 | 미확인 | 미확인 | Findings of EMNLP 2025 | [상세](datasets/InteractSpeech.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -266,7 +269,7 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Voice-Commandable Robotic Forklift | Teller 외 | ICRA 2010 (확장 JFR 2015) | 자체 | 음성+펜 제스처 작업 지시 | [요약](papers/2010-Voice-Commandable-Robotic-Forklift.md) |
 | TurnBench | Jiang, Sanabria 외 | arXiv 2026 (2608.25218) | TurnBench, otoSpeech | 차례 교환 14개 시스템 표준 비교 | [요약](papers/2026-TurnBench.md) |
 | Speculative End-Turn Detector | Ok, Yoo, Lee | ACL 2026 | OpenETD | 엣지-서버 협력 발화 종료 검출 | [요약](papers/2026-SpeculativeETD.md) |
-| Semantic-Aware Interruption Detection | 미확인 | arXiv 2026 (2603.24144) | SID-Bench | 의미 기반 끼어들기 검출과 APT 지표 | [요약](papers/2026-SID-Bench-Interruption-Detection.md) |
+| Semantic-Aware Interruption Detection | Xia 외 (Alibaba Qwen 공동) | arXiv 2026 (2603.24144) | SID-Bench | 의미 기반 끼어들기 검출과 APT 지표 | [요약](papers/2026-SID-Bench-Interruption-Detection.md) |
 | Noise-Robust Turn-Taking for Dialogue Robots | Inoue 외 | IROS 2025 | 자체 | 쇼핑몰 로봇 잡음 강건 VAP 현장 실험 | [요약](papers/2025-Noise-Robust-VAP-Dialogue-Robots.md) |
 | General Turn-taking Models for HRI | Skantze, Irfan | HRI 2025 | 자체(Furhat, 39명) | TurnGPT+VAP 로봇 적용 | [요약](papers/2025-General-Turn-Taking-Models-HRI.md) |
 | Interruption Handling for Conversational Robots | Cao 외 | RSS 2025 | 자체(21명) | 끼어들기 의도별 LLM 대응 | [요약](papers/2025-Interruption-Handling-Conversational-Robots.md) |
@@ -282,6 +285,15 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | ELLSA-Bench | Zhang, Wang 외 | arXiv 2026 (2612.11226) | ELLSA-Bench | 전이중 사람-장면-로봇 폐루프 평가 | [요약](papers/2026-ELLSA-Bench.md) |
 | Active Listening (AL-PPO) | Qian 외 | arXiv 2026 (2612.18140) | 미확인 | 잘 들리는 위치로 움직이는 화자 추출 | [요약](papers/2026-Active-Listening-Embodied-TSE.md) |
 | RealMAN | Yang, Li 외 | NeurIPS 2024 D&B | RealMAN | 실녹음 다채널 향상·위치 추정 | [요약](papers/2024-RealMAN.md) |
+| ICASSP 2023 AEC Challenge | Cutler 외 (Microsoft) | IEEE OJSP 2024 | AEC Challenge | 동시 발화 에코 제거, MOS+단어 정확도 평가 | [요약](papers/2024-AEC-Challenge.md) |
+| Near-Real-Time Ego Speech Filtering Pipeline | Li, Kunneman, Hindriks | RO-MAN 2024 | 자체 | 로봇 발화 중 끼어든 사람 음성 추출 | [요약](papers/2024-Ego-Speech-Filtering-Interruption-Pipeline.md) |
+| Spectral Oversubtraction? | Li, Hindriks, Kunneman | arXiv 2024 (2409.06274) | 자체(Pepper) | 자기 발화 제거 뒤 손상된 음성 복원 | [요약](papers/2024-Spectral-Oversubtraction-Ego-Speech.md) |
+| Neural AEC Optimized Using an ASR | Howard 외 (Google) | ICASSP 2021 | 자체 | ASR 손실·합성 데이터로 에코 제거 학습 | [요약](papers/2021-Neural-AEC-ASR-Loss.md) |
+| Conformer-based Joint AEC/SE/SS Frontend | O'Malley 외 (Google) | ASRU 2021 | 자체 | 에코·잡음·경쟁 화자 통합 전단 | [요약](papers/2021-Conformer-Joint-AEC-Frontend.md) |
+| Implicit AEC for KWS and DDD | Cornell 외 (Amazon) | IEEE SLT 2022 | Speech Commands v2, Alexa(비공개) | 참조 신호만 넣어 재생 중 명령 검출 | [요약](papers/2022-Implicit-AEC-KWS-DDD.md) |
+| IHBench | Salimi 외 (Boson AI) | AAAI 2027 (arXiv 2606.19595) | IHBench | 끼어들기 뒤 업무 복구 평가 | [요약](papers/2026-IHBench.md) |
+| Relative Position Cue Speaker Extraction | Eisenberg, Chazan, Gannot | arXiv 2026 (2611.01757) | 미확인 | 왼쪽/오른쪽 같은 상대 위치로 화자 지정 | [요약](papers/2026-Relative-Position-Cue-TSE.md) |
+| Context-Aware Preface Generation | Okafuji, Inoue, Ohira | arXiv 2026 (2607.23204) | 쇼핑몰 현장 실험 | 응답 전 짧은 서두로 로봇 지연 완화 | [요약](papers/2026-Context-Aware-Preface-Dialogue-Robot.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -344,3 +356,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-25](daily/2026-12-25.md)
 - [2026-12-26](daily/2026-12-26.md)
 - [2026-12-27](daily/2026-12-27.md)
+- [2026-12-28](daily/2026-12-28.md)
