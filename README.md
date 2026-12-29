@@ -116,6 +116,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | AEC Challenge | 영어 추정(미확인) | 실녹음 50,000개 이상·기기 10,000종 이상, 합성 10,000예 | 재생 신호+마이크 쌍, 동시 발화·기기 이동 | 로봇이 말하는 중 끼어들기 인식용 에코 제거 | 원천별 상이, 실녹음 라이선스 미확인 (코드 MIT) | 공개 (GitHub LFS) | ICASSP 2021~2023, IEEE OJSP 2024 | [상세](datasets/AEC-Challenge.md) |
 | IHBench | 영어 추정(미확인) | 업무 영역 10개, 끼어들기 6종 | 업무 대화 중간에 끼어들기 삽입 | 중단 뒤 작업 복구 평가 | CC BY 4.0(2차 확인), 코드 Apache 2.0 | 공개 (HF) | AAAI 2027 | [상세](datasets/IHBench.md) |
 | InteractSpeech | 영어 | 150시간 | 합성+실제 대화, 끼어들기·맞장구 주석 | 끼어들기/맞장구 구분 학습 | 미확인 | 미확인 | Findings of EMNLP 2025 | [상세](datasets/InteractSpeech.md) |
+| trajectoRIR | 음성 포함(언어 미확인) | RIR 8,648개, 이동 녹음 108개·3.4시간 | 레일 로봇 카트 이동 녹음, 3속도, ego-noise | 이동 로봇의 시변 잔향·다채널 전단 검증 | 데이터 미확인 (논문 CC BY 4.0) | 공개 (Zenodo) | EURASIP JASMP 2026 | [상세](datasets/trajectoRIR.md) |
+| DuplexWorld-Omni | 미확인 | 과제 360개, 환경 5종 | 스마트홈·보행·차량 등 시뮬레이션, 실시간 시청각 | 듣고 말하며 행동하는 폐루프 평가 | 미확인 | 미확인 | arXiv 2026 | [상세](datasets/DuplexWorld-Omni.md) |
+| InteractionBench | 미확인 | 221문항(2차 자료) | 합성 사용자 음성, 실시간 입력 | 로봇 음성 엔진의 응답 시점 점검 | 미확인 | 공개 (GitHub, 직접 확인 못 함) | arXiv 2026 | [상세](datasets/InteractionBench.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -294,6 +297,16 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | IHBench | Salimi 외 (Boson AI) | AAAI 2027 (arXiv 2606.19595) | IHBench | 끼어들기 뒤 업무 복구 평가 | [요약](papers/2026-IHBench.md) |
 | Relative Position Cue Speaker Extraction | Eisenberg, Chazan, Gannot | arXiv 2026 (2611.01757) | 미확인 | 왼쪽/오른쪽 같은 상대 위치로 화자 지정 | [요약](papers/2026-Relative-Position-Cue-TSE.md) |
 | Context-Aware Preface Generation | Okafuji, Inoue, Ohira | arXiv 2026 (2607.23204) | 쇼핑몰 현장 실험 | 응답 전 짧은 서두로 로봇 지연 완화 | [요약](papers/2026-Context-Aware-Preface-Dialogue-Robot.md) |
+| Joint Echo/Reverb/Noise Reduction | Carbajal, Serizel, Vincent, Humbert | IEEE/ACM TASLP 2020 | 자체(스마트 스피커) | 에코·잔향·잡음 다채널 동시 제거 | [요약](papers/2020-Joint-Echo-Reverb-Noise-Reduction.md) |
+| Ego-noise Reduction with SCM Learning + MVDR | Lagacé, Ferland, Grondin | IROS 2023 | 자체(Jackal, 16마이크) | 90초 보정으로 이동 로봇 잡음 제거 | [요약](papers/2023-Ego-Noise-SCM-MVDR-Jackal.md) |
+| Joint Control of AEC, Beamforming, Postfiltering | Haubner, Kellermann | EUSIPCO 2022 | 미확인 | 신경망 하나로 전단 세 모듈의 적응 제어 | [요약](papers/2022-Joint-Control-AEC-Beamforming-Postfilter.md) |
+| Multi-Channel AEC Based on DOA | Zhao, Zhang, Wang | Interspeech 2025 | 미확인 | 음원 방향을 이용한 다채널 에코 제거 | [요약](papers/2025-Multichannel-AEC-DOA.md) |
+| iPhonMatchNet | Lee, Cho (NCSOFT) | arXiv 2023 (2309.06096) | 미확인 | 재생 중 사용자 정의 키워드 검출 | [요약](papers/2023-iPhonMatchNet.md) |
+| Building for Speech | Addlesee, Papaioannou | Frontiers in Robotics and AI 2025 | 없음 | 음성 상호작용용 로봇 하드웨어 권고 | [요약](papers/2025-Building-for-Speech-Social-Robots.md) |
+| Spatial Speech Perception Systems Survey | Shao, Kanoulas | arXiv 2026 (2607.02296) | 해당 없음 | 위치 추정·향상·ASR 통합 서베이 | [요약](papers/2026-Spatial-Speech-Perception-Survey.md) |
+| trajectoRIR | Damiano 외 | EURASIP JASMP 2026 | trajectoRIR | 이동 마이크 음향 데이터베이스 | [요약](papers/2026-trajectoRIR.md) |
+| DuplexWorld-Omni | 미확인 | arXiv 2026 (2612.14354) | DuplexWorld-Omni | 전이중 시청각 에이전트 실시간 평가 | [요약](papers/2026-DuplexWorld-Omni.md) |
+| InteractionBench | He 외 | arXiv 2026 (2611.02430) | InteractionBench | 실시간 음성 시스템 응답 시점·과제 평가 | [요약](papers/2026-InteractionBench.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -357,3 +370,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-26](daily/2026-12-26.md)
 - [2026-12-27](daily/2026-12-27.md)
 - [2026-12-28](daily/2026-12-28.md)
+- [2026-12-29](daily/2026-12-29.md)
