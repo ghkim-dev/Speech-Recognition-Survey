@@ -117,8 +117,11 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | IHBench | 영어 추정(미확인) | 업무 영역 10개, 끼어들기 6종 | 업무 대화 중간에 끼어들기 삽입 | 중단 뒤 작업 복구 평가 | CC BY 4.0(2차 확인), 코드 Apache 2.0 | 공개 (HF) | AAAI 2027 | [상세](datasets/IHBench.md) |
 | InteractSpeech | 영어 | 150시간 | 합성+실제 대화, 끼어들기·맞장구 주석 | 끼어들기/맞장구 구분 학습 | 미확인 | 미확인 | Findings of EMNLP 2025 | [상세](datasets/InteractSpeech.md) |
 | trajectoRIR | 음성 포함(언어 미확인) | RIR 8,648개, 이동 녹음 108개·3.4시간 | 레일 로봇 카트 이동 녹음, 3속도, ego-noise | 이동 로봇의 시변 잔향·다채널 전단 검증 | 데이터 미확인 (논문 CC BY 4.0) | 공개 (Zenodo) | EURASIP JASMP 2026 | [상세](datasets/trajectoRIR.md) |
-| DuplexWorld-Omni | 미확인 | 과제 360개, 환경 5종 | 스마트홈·보행·차량 등 시뮬레이션, 실시간 시청각 | 듣고 말하며 행동하는 폐루프 평가 | 미확인 | 미확인 | arXiv 2026 | [상세](datasets/DuplexWorld-Omni.md) |
-| InteractionBench | 미확인 | 221문항(2차 자료) | 합성 사용자 음성, 실시간 입력 | 로봇 음성 엔진의 응답 시점 점검 | 미확인 | 공개 (GitHub, 직접 확인 못 함) | arXiv 2026 | [상세](datasets/InteractionBench.md) |
+| DuplexWorld-Omni | 미확인 | 과제 360개, 환경 5종 | 스마트홈·보행·차량 등 시뮬레이션, 실시간 시청각 | 듣고 말하며 행동하는 폐루프 평가 | 코드 MIT(자산별 상이), 녹음 데이터 미확인 | 공개 (GitHub, HF) | arXiv 2026 | [상세](datasets/DuplexWorld-Omni.md) |
+| InteractionBench | 미확인 | 221문항(2차 자료) | 합성 사용자 음성, 실시간 입력 | 로봇 음성 엔진의 응답 시점 점검 | BSL 1.1 (비상업 학술 연구 가능) | 공개 (GitHub) | arXiv 2026 | [상세](datasets/InteractionBench.md) |
+| CU-Move | 영어(미국) | 1,000명 이상(논문 기술), 배포본 미확인 | 실주행 차량, 8채널 44 kHz, 잡음 조건 14종 | 차량 경로 안내 음성 대화 | 라이선스 구매 방식, 현재 조건 미확인 | 문의 (UT Dallas) | Eurospeech 2001 | [상세](datasets/CU-Move.md) |
+| Australian English In-Car | 영어(호주) | 50명, 주행 조건 7종 | 실차 8마이크, 운전자 음성 | 주행 조건별 명령 인식 | 미확인 | 미확인 | ICASSP 2009 | [상세](datasets/Australian-English-In-Car.md) |
+| Car-Command | 영어(중국어 억양, 2차 확인) | 명령 42종, 약 8,500개 | 크라우드소싱 짧은 음성 | 차량 제어 명령 분류 | 미확인 | 공개 (Kaggle) | 논문 없음 | [상세](datasets/Car-Command.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -307,6 +310,13 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | trajectoRIR | Damiano 외 | EURASIP JASMP 2026 | trajectoRIR | 이동 마이크 음향 데이터베이스 | [요약](papers/2026-trajectoRIR.md) |
 | DuplexWorld-Omni | 미확인 | arXiv 2026 (2612.14354) | DuplexWorld-Omni | 전이중 시청각 에이전트 실시간 평가 | [요약](papers/2026-DuplexWorld-Omni.md) |
 | InteractionBench | He 외 | arXiv 2026 (2611.02430) | InteractionBench | 실시간 음성 시스템 응답 시점·과제 평가 | [요약](papers/2026-InteractionBench.md) |
+| CU-Move | Hansen 외 | Eurospeech 2001 | CU-Move | 차량 잡음 분석과 다채널 코퍼스 구축 | [요약](papers/2001-CU-Move.md) |
+| Australian English In-Car Corpus | Kleinschmidt 외 | ICASSP 2009 | Australian English In-Car | 운전자 음성 코퍼스와 기준 인식 실험 | [요약](papers/2009-Australian-English-In-Car.md) |
+| Passenger Intents in Autonomous Vehicles (AMIE) | Okur 외 | CICLing 2019 | 자체(AMIE) | 자율주행차 승객 발화의 의도·슬롯 인식 | [요약](papers/2019-AMIE-Passenger-Intents.md) |
+| Talk2Drive | Cui 외 | arXiv 2023 (2312.09397) | 자체 실차 실험 | 음성 명령→LLM→실차 제어, 개입률 감소 | [요약](papers/2023-Talk2Drive.md) |
+| Listen, Look, Drive (EchoVLA) | 미확인 | arXiv 2026 (2601.12142) | nuScenes+합성 음성 | 감정 포함 음성 직접 입력 주행 VLA | [요약](papers/2026-Listen-Look-Drive.md) |
+| Vehicle Voice Command Authorization | Afroze 외 | arXiv 2026 (2609.19630) | 자체 202개 시나리오(텍스트) | 음성 명령 실행 허가 판단의 안전성 평가 | [요약](papers/2026-Vehicle-Voice-Command-Authorization.md) |
+| Safeguards for Speech2Speech Assistants | Endler 외 | KI 2026 | 미확인 | 차량 음성 대화 모델의 안전 검사와 지연 | [요약](papers/2026-Speech2Speech-Safeguards-Automotive.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -371,3 +381,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-27](daily/2026-12-27.md)
 - [2026-12-28](daily/2026-12-28.md)
 - [2026-12-29](daily/2026-12-29.md)
+- [2026-12-30](daily/2026-12-30.md)
