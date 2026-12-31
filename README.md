@@ -122,6 +122,9 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | CU-Move | 영어(미국) | 1,000명 이상(논문 기술), 배포본 미확인 | 실주행 차량, 8채널 44 kHz, 잡음 조건 14종 | 차량 경로 안내 음성 대화 | 라이선스 구매 방식, 현재 조건 미확인 | 문의 (UT Dallas) | Eurospeech 2001 | [상세](datasets/CU-Move.md) |
 | Australian English In-Car | 영어(호주) | 50명, 주행 조건 7종 | 실차 8마이크, 운전자 음성 | 주행 조건별 명령 인식 | 미확인 | 미확인 | ICASSP 2009 | [상세](datasets/Australian-English-In-Car.md) |
 | Car-Command | 영어(중국어 억양, 2차 확인) | 명령 42종, 약 8,500개 | 크라우드소싱 짧은 음성 | 차량 제어 명령 분류 | 미확인 | 공개 (Kaggle) | 논문 없음 | [상세](datasets/Car-Command.md) |
+| Audio2Tool | 영어 | 약 30,000 질의, 난이도 8단계 | 음성 복제 TTS 합성+잡음, 스마트카·스마트홈·웨어러블 | 음성 명령→기능 호출 정확도 평가 | CC BY-NC 4.0(이전 카드 기준), 코드 MIT | 공개 (Hugging Face) | Interspeech 2026 | [상세](datasets/Audio2Tool.md) |
+| Full-Duplex-Bench v3 | 영어(추정) | 녹음 100개, 시나리오 79종, 화자 12명 | 사람 실녹음 48 kHz, 비유창성 5종 | 말 고침·머뭇거림에 따른 오실행 평가 | CC BY-NC 4.0 | 공개 (GitHub, Google Drive) | arXiv 2026 | [상세](datasets/Full-Duplex-Bench-v3.md) |
+| Talk2Agent | 미확인(영어 추정) | 31.82시간 | 컴퓨터 조작 과제를 사람이 녹음 | ASR 오류가 과제 실패에 주는 몫 분리 | 미확인 | 미확인 | arXiv 2026 | [상세](datasets/Talk2Agent.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -317,6 +320,15 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Listen, Look, Drive (EchoVLA) | 미확인 | arXiv 2026 (2601.12142) | nuScenes+합성 음성 | 감정 포함 음성 직접 입력 주행 VLA | [요약](papers/2026-Listen-Look-Drive.md) |
 | Vehicle Voice Command Authorization | Afroze 외 | arXiv 2026 (2609.19630) | 자체 202개 시나리오(텍스트) | 음성 명령 실행 허가 판단의 안전성 평가 | [요약](papers/2026-Vehicle-Voice-Command-Authorization.md) |
 | Safeguards for Speech2Speech Assistants | Endler 외 | KI 2026 | 미확인 | 차량 음성 대화 모델의 안전 검사와 지연 | [요약](papers/2026-Speech2Speech-Safeguards-Automotive.md) |
+| When Robots Mishear Us | Jia, Lemon | Safe AI 워크숍 2026 (2608.28518) | SafeAgentBench, POEX | ASR 오류로 유해 지시가 실행되는 위험 분석 | [요약](papers/2026-When-Robots-Mishear-Us.md) |
+| Dependable Voice Command for Multi-UAV Swarms | Ameri 외 | arXiv 2026 (2611.18924) | 자체 합성(TTS) | 신뢰도 2단계 임계값으로 실행·확인·되묻기 구분 | [요약](papers/2026-Multi-UAV-Voice-Command-SLM.md) |
+| Ask, Don't Guess (PARDON) | Parashar, Jyothi, Sarawagi | arXiv 2026 (2610.24809) | 미확인 | 잘못 들은 구간만 되묻기, 상대 WER 최대 24% 감소 | [요약](papers/2026-PARDON-Targeted-Clarification.md) |
+| Proactive for Uncertainty | Peng 외 | arXiv 2026 (2605.25404) | 미확인 | ASR 오류 원인 진단 후 되묻기 계획 | [요약](papers/2026-Cause-Aware-Clarification-SDS.md) |
+| SGGNet² | Kim 외 | IEEE RO-MAN 2023 | 한국어 내비게이션 데이터 | 음성 잠재 벡터와 장면 그래프로 오인식 복구, 4족 로봇 | [요약](papers/2023-SGGNet2.md) |
+| Whisper Hallucinations Induced by Non-Speech Audio | Barański 외 | ICASSP 2025 | AudioSet, MUSAN 등 비음성 | 비음성 입력의 환각 문구 목록과 후처리 | [요약](papers/2025-Whisper-Hallucinations-Non-Speech.md) |
+| Audio2Tool | Pahwa 외 | Interspeech 2026 | Audio2Tool | 음성 기능 호출 벤치마크, ASR+LLM이 여전히 경쟁력 | [요약](papers/2026-Audio2Tool.md) |
+| Full-Duplex-Bench-v3 | 미확인 (NTU) | arXiv 2026 (2604.04847) | Full-Duplex-Bench v3 | 비유창 발화에서 연쇄 도구 호출 평가 | [요약](papers/2026-Full-Duplex-Bench-v3.md) |
+| Talk2Agent | Chiba 외 | arXiv 2026 (2609.38867) | Talk2Agent | 음성 인터페이스만 분리한 과제 기준 평가 | [요약](papers/2026-Talk2Agent.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -382,3 +394,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-28](daily/2026-12-28.md)
 - [2026-12-29](daily/2026-12-29.md)
 - [2026-12-30](daily/2026-12-30.md)
+- [2026-12-31](daily/2026-12-31.md)
