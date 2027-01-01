@@ -125,6 +125,8 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Audio2Tool | 영어 | 약 30,000 질의, 난이도 8단계 | 음성 복제 TTS 합성+잡음, 스마트카·스마트홈·웨어러블 | 음성 명령→기능 호출 정확도 평가 | CC BY-NC 4.0(이전 카드 기준), 코드 MIT | 공개 (Hugging Face) | Interspeech 2026 | [상세](datasets/Audio2Tool.md) |
 | Full-Duplex-Bench v3 | 영어(추정) | 녹음 100개, 시나리오 79종, 화자 12명 | 사람 실녹음 48 kHz, 비유창성 5종 | 말 고침·머뭇거림에 따른 오실행 평가 | CC BY-NC 4.0 | 공개 (GitHub, Google Drive) | arXiv 2026 | [상세](datasets/Full-Duplex-Bench-v3.md) |
 | Talk2Agent | 미확인(영어 추정) | 31.82시간 | 컴퓨터 조작 과제를 사람이 녹음 | ASR 오류가 과제 실패에 주는 몫 분리 | 미확인 | 미확인 | arXiv 2026 | [상세](datasets/Talk2Agent.md) |
+| KITE | 영어(추정) | 평가 2,880쌍(평균 5단어·3.5초), 화자 16명(2차 자료) | 조용한 녹음+MUSAN 실외 잡음 10 dB, 장면 이미지 포함 | 드론 명령 인식, 카메라 문맥 활용 | 미확인 | 공개 안내(현재 상태 미확인) | Interspeech 2019 | [상세](datasets/KITE.md) |
+| BIRDS 드론 점검 키워드 | 영어 | 8명 × 키워드 10개 × 약 50회 | 1.5초 구간 Mel-spectrogram 이미지, 녹음 환경 미확인 | 드론 명령과 화자 허가 동시 평가 | 표기 없음(저자 문의 권장) | 공개 (GitHub Releases) | EAAI 2023 | [상세](datasets/BIRDS-Drone-Inspection-Keywords.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -329,6 +331,12 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Audio2Tool | Pahwa 외 | Interspeech 2026 | Audio2Tool | 음성 기능 호출 벤치마크, ASR+LLM이 여전히 경쟁력 | [요약](papers/2026-Audio2Tool.md) |
 | Full-Duplex-Bench-v3 | 미확인 (NTU) | arXiv 2026 (2604.04847) | Full-Duplex-Bench v3 | 비유창 발화에서 연쇄 도구 호출 평가 | [요약](papers/2026-Full-Duplex-Bench-v3.md) |
 | Talk2Agent | Chiba 외 | arXiv 2026 (2609.38867) | Talk2Agent | 음성 인터페이스만 분리한 과제 기준 평가 | [요약](papers/2026-Talk2Agent.md) |
+| Kite: Automatic Speech Recognition for UAVs | Oneata, Cucu | Interspeech 2019 | KITE | 드론 명령 언어 모델 적응, WER 56.2%(미적응) 대 11.7%(정답 문법) | [요약](papers/2019-KITE-UAV-ASR.md) |
+| Multimodal speech recognition for UAVs | Oneata, Cucu | Computers & Electrical Engineering 2021 | KITE | 카메라 장면을 언어 모델 문맥으로 사용, 잡음이 클 때 효과 | [요약](papers/2021-Multimodal-ASR-UAV.md) |
+| Speaker-Keyword Classification for Drone-assisted Inspection | Li, Parsan, Wang, Dong, Yao, Qin | EAAI 2023 (2207.04027) | BIRDS 드론 점검 키워드 | 명령과 화자 동시 분류, 미허가자 탐지 76.1% | [요약](papers/2023-Speaker-Keyword-Drone-Inspection.md) |
+| UAV Control through Domain-Based ASR | Contreras, Ayala, Cruz | Computers 2020 (2009.04215) | 자체(영어·스페인어) | 음소 비교로 48개 명령에 맞춰 영어 74.81% → 93.33% | [요약](papers/2020-UAV-Domain-Based-ASR.md) |
+| Evaluating Voice Command Pipelines for Drone Control | Simões 외 | arXiv 2024 (2407.08658) | 자체(방향 명령 6종) | STT+LLM, 직접 분류, 샴 네트워크 비교 | [요약](papers/2024-Voice-Command-Pipelines-Drone.md) |
+| End-to-End Voice Intent Recognition for Human-Drone Interaction | Henry 외 | arXiv 2026 (2606.24910), RO-MAN 2026 추정 | VoiceStick | 자발 발화에서 의도를 바로 추정, 정확도 82% | [요약](papers/2026-E2E-Voice-Intent-Drone.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -395,3 +403,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-29](daily/2026-12-29.md)
 - [2026-12-30](daily/2026-12-30.md)
 - [2026-12-31](daily/2026-12-31.md)
+- [2027-01-01](daily/2027-01-01.md)
