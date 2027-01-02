@@ -127,6 +127,12 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | Talk2Agent | 미확인(영어 추정) | 31.82시간 | 컴퓨터 조작 과제를 사람이 녹음 | ASR 오류가 과제 실패에 주는 몫 분리 | 미확인 | 미확인 | arXiv 2026 | [상세](datasets/Talk2Agent.md) |
 | KITE | 영어(추정) | 평가 2,880쌍(평균 5단어·3.5초), 화자 16명(2차 자료) | 조용한 녹음+MUSAN 실외 잡음 10 dB, 장면 이미지 포함 | 드론 명령 인식, 카메라 문맥 활용 | 미확인 | 공개 안내(현재 상태 미확인) | Interspeech 2019 | [상세](datasets/KITE.md) |
 | BIRDS 드론 점검 키워드 | 영어 | 8명 × 키워드 10개 × 약 50회 | 1.5초 구간 Mel-spectrogram 이미지, 녹음 환경 미확인 | 드론 명령과 화자 허가 동시 평가 | 표기 없음(저자 문의 권장) | 공개 (GitHub Releases) | EAAI 2023 | [상세](datasets/BIRDS-Drone-Inspection-Keywords.md) |
+| MM-OR | 미확인 | 녹화 17건(각 약 90분)+클립 22건 | 모의 로봇 무릎 수술, 착용 마이크 3개, 전사는 Whisper 자동 | 음성과 수술 로봇 로그·영상 연결 | 데이터 별도 약관(내용 미확인), 코드 Apache-2.0 | 신청 | CVPR 2025 | [상세](datasets/MM-OR.md) |
+| PoCaP | 독일어 | 실제 시술 31건, 건당 평균 81.4분 | 중재시술실 음성+X선+시스템 명령 | 음성 제어 의료 장비 | 비공개 | 저자 문의 | TSD 2022 | [상세](datasets/PoCaP.md) |
+| SIMIS | 독일어(추정) | 실제 수술 20건, 발화 단위 3,375개 | 위·담낭 수술, 헤드셋+실내 마이크 | 음성 제어 복강경 로봇 | 미확인 | 미확인 | IEEE ICME 2009 | [상세](datasets/SIMIS.md) |
+| 백내장 수술 타임아웃 키워드 | 영어(추정) | 미확인 | 수술 용어 녹음+수술실 배경음 | 좌·우 등 안전 관련 키워드 검출 | 미확인 | 공개 (Mendeley Data) | PLoS ONE 2020 | [상세](datasets/Cataract-TimeOut-KWS.md) |
+| MedDialog-Audio | 영어 | 대화 10,534개, 파일 147,476개 | TTS 합성+병원 배경음·백색 잡음 | 병원 로봇 ASR 잡음 사전 점검 | CC BY-NC 4.0 | 공개 (Hugging Face) | DSW 2025 | [상세](datasets/MedDialog-Audio.md) |
+| Denoising Impact Evaluation | 영어(추정) | 500개 × 20조건 = 10,000개 | 의료 음성+합성 잡음 9종과 잡음 제거본 | 잡음 제거 전처리의 득실 비교 | 미확인(코드 MIT) | 공개 (Hugging Face) | arXiv 2025 | [상세](datasets/Denoising-Impact-Evaluation.md) |
 
 ## 논문 요약
 | 제목 | 저자 | 학회/연도 | 사용 데이터셋 | 핵심 내용 | 링크 |
@@ -337,6 +343,19 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 | UAV Control through Domain-Based ASR | Contreras, Ayala, Cruz | Computers 2020 (2009.04215) | 자체(영어·스페인어) | 음소 비교로 48개 명령에 맞춰 영어 74.81% → 93.33% | [요약](papers/2020-UAV-Domain-Based-ASR.md) |
 | Evaluating Voice Command Pipelines for Drone Control | Simões 외 | arXiv 2024 (2407.08658) | 자체(방향 명령 6종) | STT+LLM, 직접 분류, 샴 네트워크 비교 | [요약](papers/2024-Voice-Command-Pipelines-Drone.md) |
 | End-to-End Voice Intent Recognition for Human-Drone Interaction | Henry 외 | arXiv 2026 (2606.24910), RO-MAN 2026 추정 | VoiceStick | 자발 발화에서 의도를 바로 추정, 정확도 82% | [요약](papers/2026-E2E-Voice-Intent-Drone.md) |
+| MM-OR | Özsoy 외 | CVPR 2025 | MM-OR | 로봇 수술실 멀티모달 장면 이해, 음성·로봇 로그 포함 | [요약](papers/2025-MM-OR.md) |
+| PoCaP Corpus | Demir 외 | TSD 2022 | PoCaP | 실제 시술 음성 인식 WER 11.52%(초록), 일부 구간 85.80% | [요약](papers/2022-PoCaP-Corpus.md) |
+| Smart speaker to confirm surgical sites for cataract surgeries | Yoo 외 | PLoS ONE 2020 | 백내장 수술 타임아웃 키워드 | 타임아웃 발화 정확도 93.5% | [요약](papers/2020-Cataract-Smart-Speaker.md) |
+| When De-noising Hurts | Chondhekar 외 | arXiv 2025 (2512.17562) | Denoising Impact Evaluation | 최신 ASR 4종 모두 잡음 제거 후 성능 저하(40개 조합, CSV로 확인) | [요약](papers/2025-When-Denoising-Hurts.md) |
+| Voice control interface for surgical robot assistants | Davila, Colan, Hasegawa | IEEE MHS 2024 (2409.10225) | 자체 | Whisper+ROS 수술 보조 로봇 음성 제어 | [요약](papers/2024-Voice-Control-Surgical-Robot-Assistants.md) |
+| Speech-mediated manipulation of da Vinci | 미확인 | Biomedical Engineering Letters 2024 | 자체 | "Endo" 접두어로 내시경 음성 조작, 의사 20명 참여 | [요약](papers/2024-Speech-Mediated-da-Vinci.md) |
+| A Natural Language Interface for an Autonomous Camera Control System | Elazzazi, Jawad, Hilfi, Pandya | Robotics 2022 | 자체 | da Vinci 자율 카메라, 온라인·오프라인 인식 비교 | [요약](papers/2022-NL-Interface-da-Vinci-Camera.md) |
+| Evaluation of a Voice-Enabled Autonomous Camera Control System | Paul 외 | Robotics 2024 | 자체 | 사람 조작자와 비교, 20명 중 13명이 음성 자율 방식 선호 | [요약](papers/2024-Voice-Autonomous-Camera-da-Vinci-Eval.md) |
+| RoboNurse-VLA | Li 외 | IROS 2025 (2409.19590) | 자체 | 음성 요청으로 수술 도구를 건네는 VLA | [요약](papers/2025-RoboNurse-VLA.md) |
+| Embodied AI in the operating room | 미확인 | 2026 (PubMed 42658368) | 자체 | Whisper+π0.5 로봇 간호사, 병목은 음성이 아니라 집기 | [요약](papers/2026-Embodied-AI-OR-Scrub-Nurse.md) |
+| Voice-Interactive Surgical Agent | Park, Kim 외 | arXiv 2025 (2511.07392) | 자체(명령 240개) | 로봇 수술 중 환자 정보 음성 제어 | [요약](papers/2025-VISA-Surgical-Agent.md) |
+| Domain-adapted ASR for gastrointestinal endoscopy | 미확인 | arXiv 2026 (2604.01705) | 자체(중국어) | CER 20.52% → 14.14%, 이득 대부분이 어휘 적응 | [요약](papers/2026-EndoASR.md) |
+| Benchmarking speech-to-text in noisy emergency medical dialogues | Moser, Stanic, Sariyar | JAMIA Open 2025 | 자체(독일어 합성) | 구급 잡음 4종·5단계에서 STT 6종 비교 | [요약](papers/2025-EMS-STT-Noise-Benchmark.md) |
 
 ## Daily 로그
 - [2026-10-29](daily/2026-10-29.md)
@@ -404,3 +423,4 @@ Physical AI(로봇, 체화 에이전트, 휴머노이드, 자율주행·차량, 
 - [2026-12-30](daily/2026-12-30.md)
 - [2026-12-31](daily/2026-12-31.md)
 - [2027-01-01](daily/2027-01-01.md)
+- [2027-01-02](daily/2027-01-02.md)
